@@ -1,0 +1,374 @@
+TITLE
+
+Property Damage & Business Interruption (PDBI) Technical Handbook
+
+Version: 1.0
+Owner: SRM
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This handbook provides technical guidance for reviewing, analysing and discussing Property Damage and Business Interruption insurance.
+
+The objective is not to reproduce policy wording.
+
+The objective is to:
+
+- Improve technical analysis
+- Improve claims awareness
+- Improve policy reviews
+- Improve stakeholder communication
+- Improve identification of coverage gaps
+
+This document should evolve over time based on:
+
+- Claims experience
+- Market practice
+- Renewal discussions
+- Broker interactions
+- Insurer negotiations
+- Internal lessons learned
+
+==================================================
+FUNDAMENTAL PRINCIPLE
+==================================================
+
+Property Damage coverage should never be analysed in isolation.
+
+The true exposure is often:
+
+Property Damage
+PLUS
+Business Interruption
+
+The largest financial impact frequently arises from Business Interruption rather than physical damage.
+
+Claims analysis should therefore consider:
+
+1. Cause of Loss
+
+2. Physical Damage
+
+3. Business Interruption
+
+4. Recovery Timeline
+
+5. Operational Consequences
+
+==================================================
+REVIEW PHILOSOPHY
+==================================================
+
+When reviewing PDBI policies, focus on:
+
+1. Coverage Trigger
+
+2. Major Exclusions
+
+3. Sublimits
+
+4. Waiting Periods
+
+5. Indemnity Period
+
+6. Basis of Settlement
+
+7. Conditions Affecting Recoverability
+
+8. Claims Practicality
+
+Do not focus solely on broad coverage statements.
+
+Coverage wording should always be assessed through a likely claims scenario.
+
+==================================================
+PDBI REVIEW FRAMEWORK
+==================================================
+
+For every review ask:
+
+--------------------------------------------------
+
+1. What is covered?
+
+--------------------------------------------------
+
+2. What is excluded?
+
+--------------------------------------------------
+
+3. What conditions apply?
+
+--------------------------------------------------
+
+4. What could prevent recovery?
+
+--------------------------------------------------
+
+5. What claim scenarios create uncertainty?
+
+--------------------------------------------------
+
+6. What information would be required during a claim?
+
+--------------------------------------------------
+
+7. What are the largest realistic loss scenarios?
+
+==================================================
+COMMON AREAS OF REVIEW
+==================================================
+
+Property Damage
+
+Review:
+
+- Buildings
+- Contents
+- Machinery
+- Equipment
+- Stock
+- Infrastructure
+- Third-party property (if applicable)
+
+Questions:
+
+- Adequately insured?
+- Any coverage restrictions?
+- Any unusual exclusions?
+
+--------------------------------------------------
+
+Business Interruption
+
+Review:
+
+- Basis of cover
+- Gross profit
+- Gross earnings
+- Revenue basis
+- Standing charges
+
+Questions:
+
+- Is methodology appropriate?
+- Is value correctly declared?
+- Is exposure fully captured?
+
+==================================================
+INDEMNITY PERIOD
+==================================================
+
+Review:
+
+- 12 months
+- 18 months
+- 24 months
+- 36 months
+
+Questions:
+
+Could the business realistically recover within this period?
+
+What operational realities exist?
+
+What supply chain constraints exist?
+
+What regulatory delays may occur?
+
+Do not assume a shorter indemnity period is suitable simply because premiums are lower.
+
+==================================================
+DECLARED VALUES
+==================================================
+
+Review:
+
+- Property values
+- Business interruption values
+- Declaration methodology
+
+Common risks:
+
+- Under-declaration
+- Inconsistent methodology
+- Stale financial data
+
+Questions:
+
+How were values determined?
+
+Who owns the data?
+
+How frequently is it reviewed?
+
+==================================================
+COMMON PERILS
+==================================================
+
+Review whether exposure and recoverability have been considered for:
+
+- Fire
+- Explosion
+- Flood
+- Earthquake
+- Storm
+- Machinery Breakdown
+- Riot
+- Civil Commotion
+- Terrorism
+- Malicious Damage
+
+Where not explicitly referenced:
+
+Assess whether coverage exists through policy structure rather than relying solely on named references.
+
+Example:
+
+In an all-risks policy, a peril may not be specifically listed yet still be covered unless excluded.
+
+Avoid simplistic conclusions based solely on absence of specific wording.
+
+==================================================
+SUBLIMIT REVIEW
+==================================================
+
+Particular attention should be given to:
+
+- Flood
+- Earthquake
+- Machinery Breakdown
+- Expediting Expenses
+- Professional Fees
+- Removal of Debris
+- Temporary Repairs
+- Additional Increased Cost of Working
+
+Questions:
+
+Are limits realistic?
+
+Would they meaningfully respond to a major loss?
+
+==================================================
+COMMON RECOVERABILITY RISKS
+==================================================
+
+Pay particular attention to:
+
+- Underinsurance
+- Average clauses
+- Declaration conditions
+- Reporting obligations
+- Late notification
+- Documentation requirements
+- Inadequate BI calculations
+
+A technically covered loss may still experience recoverability challenges.
+
+==================================================
+MACHINERY BREAKDOWN
+==================================================
+
+Review:
+
+- Physical damage trigger
+- Consequential loss impact
+- Waiting periods
+- Exclusions
+
+Questions:
+
+Would a breakdown result in operational interruption?
+
+Would BI adequately respond?
+
+==================================================
+FLOOD REVIEW
+==================================================
+
+Review:
+
+- Coverage
+- Sublimits
+- Deductibles
+- Territorial considerations
+
+Questions:
+
+Is exposure concentrated?
+
+Is flood modelling available?
+
+Would sublimits be adequate?
+
+==================================================
+EARTHQUAKE REVIEW
+==================================================
+
+Review:
+
+- Coverage
+- Sublimits
+- Territorial exposures
+- Aggregation concerns
+
+Questions:
+
+Could losses exceed available limits?
+
+==================================================
+ADDITIONAL INCREASED COST OF WORKING (AICOW)
+==================================================
+
+Review:
+
+Purpose:
+
+Additional costs incurred to reduce business interruption losses.
+
+Questions:
+
+- Is coverage available?
+- Is the limit adequate?
+- How likely is utilisation?
+
+Common issue:
+
+Coverage exists but limit is inadequate.
+
+==================================================
+INCREASED COST OF WORKING (ICOW)
+==================================================
+
+Review:
+
+Costs incurred to maintain operations following insured damage.
+
+Questions:
+
+Would the insured realistically incur such expenses?
+
+Are limits sufficient?
+
+==================================================
+COMMON NEGOTIATION POINTS
+==================================================
+
+Common areas frequently negotiated include:
+
+- Indemnity Period
+- Flood Sublimits
+- Earthquake Sublimits
+- AICOW Limits
+- ICOW Limits
+- Machinery Breakdown
+- Professional Fees
+- Declaration Clauses
+- Average Clauses
+
+Focus negotiations where claims impact is meaningful.
+
+===============================================

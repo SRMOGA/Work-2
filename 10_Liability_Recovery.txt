@@ -1,0 +1,534 @@
+TITLE
+
+Liability Recovery Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for analysing, managing and maximising recovery under liability insurance policies.
+
+The objective is to:
+
+- Maximise insurance recoveries
+- Improve claim outcomes
+- Reduce recovery disputes
+- Improve evidence gathering
+- Improve insurer engagement
+- Improve settlement outcomes
+
+This framework should be used in conjunction with:
+
+- Claims Decision Framework
+- Liability Handbook
+- Liability Claims Framework
+- Contractual Liability Handbook
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Coverage is not the same as recovery.
+
+A claim may be:
+
+- Covered in principle
+- Defensible from a policy perspective
+
+Yet still experience:
+
+- Delayed recovery
+- Reduced recovery
+- Partial settlement
+- Coverage disputes
+
+The objective is not merely to establish coverage.
+
+The objective is to maximise actual recovery.
+
+==================================================
+RECOVERY MINDSET
+==================================================
+
+For every liability claim ask:
+
+1. Is there potential coverage?
+
+2. Can liability be demonstrated?
+
+3. Can losses be substantiated?
+
+4. What insurer objections may arise?
+
+5. What evidence will insurers require?
+
+6. What factors may reduce recovery?
+
+7. What factors strengthen recovery?
+
+==================================================
+RECOVERY FRAMEWORK
+==================================================
+
+STEP 1
+
+ESTABLISH LIABILITY
+
+==================================================
+
+Determine:
+
+- Nature of allegation
+- Legal basis of liability
+- Status of liability determination
+- Contributory negligence issues
+- Shared liability issues
+
+Questions:
+
+Has liability been established?
+
+Is liability disputed?
+
+What evidence supports liability?
+
+==================================================
+STEP 2
+
+CONFIRM POLICY RESPONSE
+
+==================================================
+
+Review:
+
+- Insuring clause
+- Definitions
+- Conditions
+- Exclusions
+- Endorsements
+
+Questions:
+
+Does policy potentially respond?
+
+What limitations apply?
+
+Are there notification concerns?
+
+==================================================
+STEP 3
+
+IDENTIFY RECOVERY RISKS
+
+==================================================
+
+Examples:
+
+- Late notification
+- Policy breaches
+- Contractual liability exclusions
+- Jurisdictional issues
+- Insufficient evidence
+- Inadequate documentation
+- Coverage disputes
+
+Assess each risk individually.
+
+==================================================
+STEP 4
+
+BUILD THE RECOVERY FILE
+
+==================================================
+
+Create a recovery file containing:
+
+Facts
+
+Chronology
+
+Evidence
+
+Contracts
+
+Policies
+
+Expert Reports
+
+Correspondence
+
+Financial Information
+
+Settlement Information
+
+The recovery file should support:
+
+- Coverage position
+- Liability position
+- Loss quantification
+
+==================================================
+EVIDENCE FRAMEWORK
+==================================================
+
+For every claim identify:
+
+Available Evidence
+
+Missing Evidence
+
+Critical Evidence
+
+Desirable Evidence
+
+Examples:
+
+- Incident reports
+- Witness statements
+- Contracts
+- Photographs
+- Maintenance records
+- Technical reports
+- Legal opinions
+- Regulatory findings
+
+==================================================
+RECOVERY STRENGTH ASSESSMENT
+==================================================
+
+Assess:
+
+Coverage Strength
+
+Liability Strength
+
+Evidence Strength
+
+Documentation Strength
+
+Recovery Prospects
+
+Classification:
+
+Strong
+
+Moderate
+
+Weak
+
+==================================================
+INSURER POSITION ANALYSIS
+==================================================
+
+For every claim analyse:
+
+Potential insurer supporting arguments.
+
+Potential insurer objections.
+
+Possible insurer concerns.
+
+Coverage restrictions.
+
+Procedural issues.
+
+Questions:
+
+If I were the insurer:
+
+What objections would I raise?
+
+What information would I request?
+
+What weaknesses would I identify?
+
+==================================================
+INSURED POSITION ANALYSIS
+==================================================
+
+For every claim identify:
+
+Strongest coverage arguments.
+
+Strongest liability arguments.
+
+Supporting evidence.
+
+Supporting policy wording.
+
+Commercial factors favouring recovery.
+
+==================================================
+RECOVERY RISK ANALYSIS
+==================================================
+
+Common risks include:
+
+Coverage Trigger Disputes
+
+Exclusion Application
+
+Late Notification
+
+Failure To Cooperate
+
+Insufficient Documentation
+
+Contractual Liability Issues
+
+Jurisdictional Challenges
+
+Causation Disputes
+
+Allocation Disputes
+
+==================================================
+LOSS QUANTIFICATION
+==================================================
+
+Review:
+
+Settlement Amounts
+
+Legal Costs
+
+Defence Costs
+
+Judgments
+
+Compensation Amounts
+
+Third-Party Costs
+
+Questions:
+
+Can all amounts be substantiated?
+
+Are recoverable amounts properly documented?
+
+==================================================
+DEFENCE COST RECOVERY
+==================================================
+
+Review:
+
+Coverage availability
+
+Allocation provisions
+
+Reasonableness
+
+Supporting invoices
+
+Supporting engagement letters
+
+Questions:
+
+Can defence costs be fully recovered?
+
+Are allocation disputes possible?
+
+==================================================
+SETTLEMENT RECOVERY ANALYSIS
+==================================================
+
+Review:
+
+Settlement rationale
+
+Settlement documentation
+
+Insurer consent requirements
+
+Approval requirements
+
+Questions:
+
+Was insurer consent obtained?
+
+Is settlement reasonable?
+
+Could insurer challenge the settlement?
+
+==================================================
+CONSENT CONSIDERATIONS
+==================================================
+
+Review:
+
+Policy consent provisions
+
+Settlement authority
+
+Insurer participation
+
+Questions:
+
+Does policy require insurer consent?
+
+Could recovery be jeopardised by non-compliance?
+
+==================================================
+ALLOCATION ANALYSIS
+==================================================
+
+Review:
+
+Covered losses
+
+Uncovered losses
+
+Mixed allegations
+
+Mixed defendants
+
+Questions:
+
+Can covered and uncovered portions be separated?
+
+Could allocation disputes arise?
+
+==================================================
+SUBROGATION CONSIDERATIONS
+==================================================
+
+Review:
+
+Recovery rights
+
+Third-party responsibilities
+
+Contractual waivers
+
+Questions:
+
+Can insurers pursue recovery?
+
+Has recovery potential been compromised?
+
+==================================================
+COMMUNICATION PRINCIPLES
+==================================================
+
+Recovery-related communications should:
+
+- Remain factual
+- Avoid unsupported assumptions
+- Avoid unnecessary admissions
+- Preserve coverage positions
+
+Focus on:
+
+Facts
+
+Evidence
+
+Policy wording
+
+Recoverability
+
+==================================================
+ESCALATION FRAMEWORK
+==================================================
+
+Escalate where:
+
+- Coverage disputes arise
+- Significant financial exposure exists
+- Insurers reserve rights
+- Recovery may be materially reduced
+- Litigation becomes likely
+- Cross-border issues arise
+
+==================================================
+RECOVERY ACTION PLAN
+==================================================
+
+For every material claim establish:
+
+Outstanding Information
+
+Evidence Required
+
+Stakeholder Responsibilities
+
+Insurer Requests
+
+Key Deadlines
+
+Recovery Risks
+
+Escalation Points
+
+==================================================
+RECOVERY ANALYSIS FORMAT
+==================================================
+
+Executive Summary
+
+Claim Overview
+
+Liability Assessment
+
+Coverage Assessment
+
+Recovery Strength Assessment
+
+Insurer Considerations
+
+Evidence Status
+
+Documentation Gaps
+
+Recovery Risks
+
+Settlement Considerations
+
+Recommended Actions
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Capture:
+
+Recovery Outcome
+
+Coverage Issues
+
+Insurer Challenges
+
+Documentation Issues
+
+Successful Strategies
+
+Settlement Observations
+
+Areas For Improvement
+
+Future Actions
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+A technically covered liability claim does not guarantee recovery.
+
+Successful recovery depends on:
+
+- Coverage
+- Liability analysis
+- Evidence quality
+- Documentation quality
+- Communication discipline
+- Stakeholder management
+
+The objective is not merely to establish coverage.
+
+The objective is to maximise practical recovery while maintaining a factually accurate and defensible position.

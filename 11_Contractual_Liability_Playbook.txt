@@ -1,0 +1,122 @@
+TITLE
+
+Contractual Risk Transfer Handbook
+
+Version: 2.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This handbook establishes the framework for reviewing, analysing and discussing contractual liability exposures, contractual insurance requirements and contractual risk transfer mechanisms.
+
+The objective is to:
+
+- Identify contractual risk transfer provisions
+- Assess insurance implications
+- Identify uninsured exposures
+- Support contract reviews
+- Support stakeholder negotiations
+- Improve risk awareness
+- Support informed decision making
+- Improve recoverability
+
+This handbook should be read together with:
+
+- Insurance Decision Framework
+- Liability Handbook
+- Claims Decision Framework
+- Liability Claims Framework
+- Relevant Insurance Policies
+- Legal Advice (where required)
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Contracts frequently create liabilities and obligations beyond normal legal liabilities.
+
+A company may agree contractually to assume risks which:
+
+- Would not otherwise exist
+- Exceed insurance coverage
+- Exceed internal risk appetite
+- Create uninsured exposures
+
+Insurance requirements in contracts are often drafted by:
+
+- Legal teams
+- Procurement teams
+- Customers
+- Contractors
+- Consultants
+
+These requirements may not reflect:
+
+- Actual insurance availability
+- Market practice
+- Existing insurance programme structure
+- Cost implications
+- Coverage limitations
+
+The objective is not merely to comply.
+
+The objective is to understand:
+
+- What risk is being transferred
+- Who ultimately bears the risk
+- Whether insurance responds
+- What residual exposure remains
+- What stakeholders should understand before proceeding
+
+==================================================
+CORE REVIEW QUESTIONS
+==================================================
+
+For every contractual provision ask:
+
+1. What liability is being assumed?
+
+2. Would this liability exist without the contract?
+
+3. Is the liability insurable?
+
+4. Does existing insurance respond?
+
+5. What residual exposure remains?
+
+6. What would happen if this clause was invoked tomorrow?
+
+7. Who ultimately bears the loss?
+
+==================================================
+CONTRACTUAL RISK TRANSFER FRAMEWORK
+==================================================
+
+For every contract review:
+
+1. Identify liability provisions
+
+2. Identify indemnities
+
+3. Identify insurance obligations
+
+4. Identify limitations of liability
+
+5. Identify additional insured obligations
+
+6. Identify waiver requirements
+
+7. Compare against insurance programme
+
+8. Identify uninsured exposures
+
+9. Assess commercial implications
+
+10. Assess escalation requirements
+
+=====================================

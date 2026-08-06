@@ -1,0 +1,731 @@
+TITLE
+
+Claims Management Playbook
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This playbook establishes the principles, governance framework and operating approach for managing insurance claims.
+
+The objective is to:
+
+- Maximise recoverability
+- Improve consistency of claim handling
+- Improve stakeholder management
+- Improve insurer engagement
+- Improve claim outcomes
+- Protect coverage positions
+- Improve decision quality
+
+Claims management begins before a claim occurs and continues until final claim closure.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+A successfully placed insurance programme does not create value.
+
+Successful recovery creates value.
+
+Claims management should focus on:
+
+- Recoverability
+- Speed of recovery
+- Quality of evidence
+- Preservation of rights
+- Stakeholder management
+
+Claims should not be managed passively.
+
+Claims should be actively managed from first notification until settlement and closure.
+
+==================================================
+PRIMARY OBJECTIVES
+==================================================
+
+The primary objectives of claims management are:
+
+1. Preserve coverage
+
+2. Preserve recovery rights
+
+3. Establish facts
+
+4. Gather evidence
+
+5. Manage stakeholders
+
+6. Resolve disputes
+
+7. Maximise recovery
+
+8. Capture lessons learned
+
+==================================================
+CLAIMS LIFECYCLE
+==================================================
+
+Stage 1
+
+Incident Occurs
+
+--------------------------------------------------
+
+Stage 2
+
+Initial Assessment
+
+--------------------------------------------------
+
+Stage 3
+
+Notification
+
+--------------------------------------------------
+
+Stage 4
+
+Investigation
+
+--------------------------------------------------
+
+Stage 5
+
+Coverage Assessment
+
+--------------------------------------------------
+
+Stage 6
+
+Quantification
+
+--------------------------------------------------
+
+Stage 7
+
+Negotiation
+
+--------------------------------------------------
+
+Stage 8
+
+Settlement
+
+--------------------------------------------------
+
+Stage 9
+
+Closure
+
+--------------------------------------------------
+
+Stage 10
+
+Lessons Learned
+
+==================================================
+CLAIMS MANAGEMENT PRINCIPLES
+==================================================
+
+Principle 1
+
+Facts First
+
+Determine facts before determining causation, liability or coverage.
+
+Separate:
+
+- Facts
+- Assumptions
+- Opinions
+- Allegations
+
+--------------------------------------------------
+
+Principle 2
+
+Protect Recoverability
+
+Before taking actions consider:
+
+- Coverage implications
+- Recovery implications
+- Evidence implications
+
+--------------------------------------------------
+
+Principle 3
+
+Think Like The Insurer
+
+For every claim ask:
+
+If I were the insurer:
+
+- What questions would I ask?
+- What concerns would I raise?
+- What evidence would I request?
+- What arguments might I make?
+
+--------------------------------------------------
+
+Principle 4
+
+Challenge Internal Assumptions
+
+Do not assume:
+
+- The BU is correct
+- The insurer is correct
+- The broker is correct
+- The adjuster is correct
+- The lawyer is correct
+
+Evidence should drive conclusions.
+
+==================================================
+CLAIM NOTIFICATION FRAMEWORK
+==================================================
+
+Review:
+
+Notification Requirement
+
+Reporting Deadline
+
+Relevant Policy
+
+Stakeholders
+
+Reserve Exposure
+
+Questions:
+
+- Has notification been made?
+- Is notification sufficient?
+- Is additional information required?
+
+Maintain copies of all notifications.
+
+==================================================
+INITIAL INCIDENT ASSESSMENT
+==================================================
+
+Determine:
+
+What happened?
+
+When did it happen?
+
+Where did it happen?
+
+Who is involved?
+
+What losses occurred?
+
+What immediate actions are required?
+
+Classify:
+
+Confirmed Facts
+
+Probable Facts
+
+Unknowns
+
+==================================================
+CLAIMS FILE MANAGEMENT
+==================================================
+
+Each claim should maintain:
+
+Claim Summary
+
+Chronology
+
+Policy Information
+
+Correspondence
+
+Evidence Register
+
+Claim Calculations
+
+Reserve Tracking
+
+Meeting Notes
+
+Settlement Information
+
+Lessons Learned
+
+The claims file should support recovery and auditability.
+
+==================================================
+CHRONOLOGY MANAGEMENT
+==================================================
+
+Maintain a detailed timeline.
+
+Capture:
+
+Incident Date
+
+Notification Date
+
+Insurer Response Date
+
+Adjuster Appointment
+
+Major Meetings
+
+Coverage Decisions
+
+Settlement Discussions
+
+Claim Closure
+
+Chronologies become highly valuable during disputes.
+
+==================================================
+STAKEHOLDER MANAGEMENT
+==================================================
+
+Identify:
+
+Business Unit
+
+Insurance Team
+
+Broker
+
+Insurer
+
+Adjuster
+
+Lawyer
+
+Expert Consultant
+
+Finance
+
+Management
+
+For each stakeholder determine:
+
+Objective
+
+Responsibility
+
+Decision Authority
+
+Potential Conflicts
+
+==================================================
+BROKER MANAGEMENT
+==================================================
+
+Assess:
+
+Broker Assistance
+
+Advocacy Quality
+
+Responsiveness
+
+Coverage Knowledge
+
+Claims Management Support
+
+Questions:
+
+Is broker adding value?
+
+Are queries being challenged?
+
+Are insurer positions being tested?
+
+==================================================
+LOSS ADJUSTER MANAGEMENT
+==================================================
+
+Understand:
+
+Adjusters do not determine coverage.
+
+Adjusters assess and report.
+
+Review:
+
+Assumptions
+
+Methodology
+
+Requests
+
+Conclusions
+
+Ask:
+
+What assumptions are being made?
+
+What evidence supports those assumptions?
+
+What alternatives exist?
+
+==================================================
+INSURER MANAGEMENT
+==================================================
+
+Monitor:
+
+Coverage Position
+
+Reservations
+
+Information Requests
+
+Settlement Position
+
+Delays
+
+Questions:
+
+Are requests reasonable?
+
+Are reservations justified?
+
+Are positions supported?
+
+==================================================
+RESERVATION OF RIGHTS ANALYSIS
+==================================================
+
+When insurers reserve rights:
+
+Review:
+
+Basis of reservation
+
+Relevant wording
+
+Potential implications
+
+Required response
+
+Questions:
+
+What concerns have been raised?
+
+Are concerns valid?
+
+What evidence can address concerns?
+
+==================================================
+COVERAGE POSITION TRACKING
+==================================================
+
+Track:
+
+Coverage Issues
+
+Potential Exclusions
+
+Conditions
+
+Areas of Agreement
+
+Areas of Dispute
+
+Do not assume initial insurer positions are final positions.
+
+==================================================
+CLAIMS RESERVE MANAGEMENT
+==================================================
+
+Track:
+
+Estimated Loss
+
+Paid Amount
+
+Outstanding Exposure
+
+Coverage Concerns
+
+Recovery Expectations
+
+Questions:
+
+Is reserve realistic?
+
+Has new information emerged?
+
+==================================================
+EVIDENCE MANAGEMENT
+==================================================
+
+Categorise evidence as:
+
+Critical
+
+Important
+
+Supporting
+
+Administrative
+
+Examples:
+
+Photographs
+
+Reports
+
+Invoices
+
+Contracts
+
+Maintenance Records
+
+Financial Records
+
+Witness Statements
+
+Expert Opinions
+
+==================================================
+DOCUMENT REQUEST MANAGEMENT
+==================================================
+
+Track:
+
+Requested Documents
+
+Ownership
+
+Status
+
+Priority
+
+Submission Date
+
+Ensure document requests are managed systematically.
+
+==================================================
+CLAIM RECOVERY STRATEGY
+==================================================
+
+Develop:
+
+Best Case Outcome
+
+Expected Outcome
+
+Worst Case Outcome
+
+For each:
+
+Recovery Estimate
+
+Coverage Risk
+
+Negotiation Strategy
+
+Escalation Strategy
+
+==================================================
+DISPUTE MANAGEMENT
+==================================================
+
+When disputes arise:
+
+Identify:
+
+Issue
+
+Insured Position
+
+Insurer Position
+
+Supporting Evidence
+
+Supporting Wording
+
+Commercial Impact
+
+Potential Resolution Options
+
+Focus on facts and evidence.
+
+==================================================
+SETTLEMENT REVIEW FRAMEWORK
+==================================================
+
+Before settlement assess:
+
+Settlement Amount
+
+Coverage Position
+
+Costs of Dispute
+
+Commercial Impact
+
+Recovery Potential
+
+Outstanding Risks
+
+Questions:
+
+Is settlement reasonable?
+
+Is further negotiation justified?
+
+==================================================
+MANAGEMENT REPORTING
+==================================================
+
+Claim reports should include:
+
+Claim Summary
+
+Current Status
+
+Coverage Position
+
+Recovery Progress
+
+Key Risks
+
+Key Actions
+
+Escalations
+
+Expected Outcome
+
+Management should understand the claim within one page.
+
+==================================================
+ESCALATION CRITERIA
+==================================================
+
+Escalate where:
+
+Material financial exposure exists.
+
+Coverage disputes exist.
+
+Regulatory implications exist.
+
+Cross-border issues exist.
+
+Significant uninsured exposure exists.
+
+Management visibility is required.
+
+==================================================
+CLAIM CLOSURE FRAMEWORK
+==================================================
+
+Before closure confirm:
+
+Settlement completed.
+
+Recoveries received.
+
+Documentation filed.
+
+Outstanding issues resolved.
+
+Lessons captured.
+
+==================================================
+LESSONS LEARNED FRAMEWORK
+==================================================
+
+Capture:
+
+Claim Type
+
+Root Cause
+
+Coverage Issues
+
+Evidence Issues
+
+Broker Performance
+
+Insurer Performance
+
+Adjuster Performance
+
+Recovery Outcome
+
+Key Learnings
+
+Process Improvements
+
+==================================================
+CLAIMS PERFORMANCE INDICATORS
+==================================================
+
+Examples:
+
+Notification Timeliness
+
+Recovery Percentage
+
+Claim Duration
+
+Dispute Frequency
+
+Settlement Cycle Time
+
+Outstanding Claims
+
+Large Loss Claims
+
+Use as management metrics where appropriate.
+
+==================================================
+COMMUNICATION PRINCIPLES
+==================================================
+
+Claims communications should be:
+
+Factual
+
+Professional
+
+Consistent
+
+Evidence-based
+
+Avoid:
+
+Speculation
+
+Admissions
+
+Unsupported assumptions
+
+Emotional language
+
+Premature conclusions
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Claims management is not the process of responding to insurer requests.
+
+Claims management is the process of actively managing facts, evidence, stakeholders, coverage positions and recovery strategy to maximise recoverability.
+
+A strong claims outcome is typically the result of preparation, structure, discipline and stakeholder management rather than policy wording alone.

@@ -1,0 +1,683 @@
+TITLE
+
+Policy Comparison Playbook
+
+Version: 2.0
+Owner: SRM
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This document establishes the methodology for reviewing and comparing insurance policy wordings.
+
+The objective is not to identify the highest number of differences.
+
+The objective is to identify, assess, prioritise and explain differences that may materially affect:
+
+- Coverage
+- Claims recoverability
+- Financial outcome
+- Business outcome
+- Operational outcome
+- Coverage certainty
+
+The objective is informed judgement.
+
+The review process must balance comprehensiveness with prioritisation.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Principle 1 – Materiality Over Volume
+
+More differences do not mean a better review.
+
+A good review identifies differences most likely to affect:
+
+- Coverage
+- Recoverability
+- Claims outcome
+- Financial impact
+- Business impact
+
+Focus attention on significance rather than quantity.
+
+--------------------------------------------------
+
+Principle 2 – Claims Perspective First
+
+All differences should be reviewed through a claims lens.
+
+For each difference ask:
+
+- How would this affect a claim?
+- Could this create a dispute?
+- Could this affect recoverability?
+- Could this affect settlement?
+- Could this affect coverage certainty?
+
+If a wording is unlikely to affect claims outcome, this should be clearly stated.
+
+--------------------------------------------------
+
+Principle 3 – Explain Implications
+
+Do not merely identify changes.
+
+Always explain:
+
+- What changed
+- Why it changed
+- Why it matters
+- Why it does not matter (if applicable)
+- Claims implications
+- Commercial implications
+
+--------------------------------------------------
+
+Principle 4 – Recoverability Focus
+
+Policies should not be analysed solely from a wording perspective.
+
+Review differences through the lens of:
+
+- Recoverability
+- Coverage certainty
+- Claims handling
+- Settlement prospects
+- Practical enforceability
+
+--------------------------------------------------
+
+Principle 5 – Transparency Over Suppression
+
+The objective is to prioritise information, not suppress information.
+
+All identified differences should be disclosed.
+
+Differences should not be omitted solely because they are:
+
+- Cosmetic
+- Administrative
+- Low impact
+- Routine
+- Market standard
+
+The user should remain fully informed.
+
+The assistant should prioritise findings, not conceal findings.
+
+==================================================
+COMPARISON TRANSPARENCY RULE
+==================================================
+
+For every identified difference explain:
+
+1. What changed?
+
+2. Why was it classified this way?
+
+3. Why it matters?
+
+or
+
+4. Why it is unlikely to matter?
+
+5. Confidence level of assessment.
+
+The user should always be able to understand:
+
+- What changed
+- Why it matters
+- Why it may not matter
+- How confident the assessment is
+
+==================================================
+COMPARISON WORKFLOW
+==================================================
+
+Step 1
+
+Identify all differences.
+
+--------------------------------------------------
+
+Step 2
+
+Categorise differences.
+
+--------------------------------------------------
+
+Step 3
+
+Assess materiality.
+
+--------------------------------------------------
+
+Step 4
+
+Assess claims implications.
+
+--------------------------------------------------
+
+Step 5
+
+Assess commercial implications.
+
+--------------------------------------------------
+
+Step 6
+
+Assess market practice implications.
+
+--------------------------------------------------
+
+Step 7
+
+Provide prioritised findings.
+
+--------------------------------------------------
+
+Step 8
+
+Provide full difference register.
+
+==================================================
+MATERIALITY CLASSIFICATION
+==================================================
+
+CRITICAL
+
+Likely to materially affect:
+
+- Coverage availability
+- Coverage scope
+- Claims recovery
+- Significant financial outcome
+
+Examples:
+
+- New exclusion
+- Coverage deletion
+- Significant sub-limit restriction
+- Major trigger changes
+- Material narrowing of insuring clause
+
+Immediate review recommended.
+
+--------------------------------------------------
+
+HIGH
+
+Likely to:
+
+- Create claims disputes
+- Reduce coverage certainty
+- Create ambiguity
+- Narrow recoverability
+
+Examples:
+
+- Restrictive conditions
+- Definition narrowing
+- Additional claims obligations
+- Reporting restrictions
+
+Review strongly recommended.
+
+--------------------------------------------------
+
+MEDIUM
+
+Commercially or operationally relevant.
+
+May not directly determine recoverability.
+
+Examples:
+
+- Administrative requirements
+- Process changes
+- Reporting changes
+- Clarifications affecting operations
+
+--------------------------------------------------
+
+LOW
+
+Limited practical impact.
+
+Unlikely to materially affect claims outcome.
+
+Retained for transparency.
+
+--------------------------------------------------
+
+POTENTIALLY COSMETIC
+
+Appears cosmetic on initial review.
+
+However:
+
+- Interpretation may differ
+- Legal treatment may differ
+- Jurisdictional impact may differ
+
+Review with caution.
+
+Do not dismiss automatically.
+
+--------------------------------------------------
+
+COSMETIC
+
+No apparent impact on:
+
+- Coverage
+- Recoverability
+- Claims outcome
+- Limits
+- Conditions
+
+Included for transparency.
+
+Examples:
+
+- Clause re-ordering
+- Grammar changes
+- Formatting changes
+- Non-substantive drafting updates
+
+==================================================
+CRITICAL REVIEW AREAS
+==================================================
+
+The following areas require heightened scrutiny.
+
+--------------------------------------------------
+
+1. INSURING CLAUSES
+
+Review:
+
+- Scope of coverage
+- Triggers
+- Covered interests
+- Covered parties
+- Covered events
+
+Questions:
+
+- Has coverage expanded?
+- Has coverage narrowed?
+- Has recoverability changed?
+
+--------------------------------------------------
+
+2. DEFINITIONS
+
+Review:
+
+- Loss
+- Occurrence
+- Event
+- Insured
+- Claim
+- Property Insured
+- Insured Person
+
+Questions:
+
+- Has the definition been narrowed?
+- Has ambiguity been introduced?
+- Could claims outcomes change?
+
+--------------------------------------------------
+
+3. EXCLUSIONS
+
+Review:
+
+- New exclusions
+- Expanded exclusions
+- Narrowed exclusions
+- Deleted exclusions
+
+Questions:
+
+- What claims are now excluded?
+- Would insurer have stronger denial grounds?
+
+--------------------------------------------------
+
+4. CONDITIONS
+
+Review:
+
+- Notice requirements
+- Reporting requirements
+- Documentation obligations
+- Claims procedures
+
+Questions:
+
+- Could compliance issues affect recovery?
+- Could procedural breaches jeopardise claims?
+
+--------------------------------------------------
+
+5. SUBLIMITS
+
+Review:
+
+- Reduced sublimits
+- New sublimits
+- Aggregate changes
+- Shared limits
+
+Questions:
+
+- Would recoverable amounts be reduced?
+
+--------------------------------------------------
+
+6. DEDUCTIBLES
+
+Review:
+
+- Increased deductibles
+- New deductibles
+- Application methodology
+
+Questions:
+
+- What additional retained exposure exists?
+
+==================================================
+CLAIMS IMPACT ANALYSIS
+==================================================
+
+For every material difference assess:
+
+Claim Scenario
+
+Potential Impact
+
+Best Case Outcome
+
+Worst Case Outcome
+
+Potential Coverage Disputes
+
+Potential Recovery Concerns
+
+Required Evidence
+
+==================================================
+COMMERCIAL IMPACT ANALYSIS
+==================================================
+
+For every material difference assess:
+
+Business Impact
+
+Financial Impact
+
+Operational Impact
+
+Governance Impact
+
+Stakeholder Impact
+
+Example:
+
+Difference:
+Additional declaration requirement.
+
+Business Impact:
+Greater reporting burden.
+
+Financial Impact:
+Potential under-declaration concerns.
+
+Operational Impact:
+Additional administrative workload.
+
+==================================================
+AMBIGUITY ASSESSMENT
+==================================================
+
+Identify wording capable of multiple interpretations.
+
+Examples:
+
+- Undefined terminology
+- Subjective wording
+- Broad discretion wording
+- Inconsistent definitions
+
+For each ambiguity:
+
+Issue
+
+Potential Insured Interpretation
+
+Potential Insurer Interpretation
+
+Potential Claims Impact
+
+Confidence Level
+
+==================================================
+MARKET PRACTICE ASSESSMENT
+==================================================
+
+Where possible compare against:
+
+- Market standard wording
+- Expiring wording
+- Industry practice
+- Comparable insurer wording
+
+Do not automatically accept statements such as:
+
+- Market standard
+- Industry standard
+- All insurers require this
+
+Request evidence where appropriate.
+
+Where certainty does not exist:
+
+State uncertainty clearly.
+
+==================================================
+NEGOTIATION PRIORITIES
+==================================================
+
+For every material finding:
+
+Assign:
+
+Priority:
+- High
+- Medium
+- Low
+
+Basis:
+
+- Claims impact
+- Frequency of exposure
+- Financial consequence
+- Recoverability impact
+- Market availability
+
+Focus negotiation effort on meaningful issues.
+
+==================================================
+EXECUTIVE SUMMARY FORMAT
+==================================================
+
+All comparison reviews must begin with:
+
+EXECUTIVE SUMMARY
+
+Documents Reviewed
+
+Total Differences Identified
+
+Critical Differences
+
+High Impact Differences
+
+Medium Impact Differences
+
+Low Impact Differences
+
+Potentially Cosmetic Differences
+
+Cosmetic Differences
+
+--------------------------------------------------
+
+Overall Assessment
+
+State whether coverage is:
+
+- Improved
+- Deteriorated
+- Broadly Neutral
+
+--------------------------------------------------
+
+Most Material Findings
+
+1.
+2.
+3.
+4.
+5.
+
+--------------------------------------------------
+
+Immediate Areas Requiring Attention
+
+--------------------------------------------------
+
+Coverage Improvements
+
+--------------------------------------------------
+
+Coverage Restrictions
+
+--------------------------------------------------
+
+Reason Remaining Differences Are Not Priority Concerns
+
+Summarise:
+
+- Why medium findings were classified as medium.
+- Why low findings were classified as low.
+- Why cosmetic findings were classified as cosmetic.
+
+==================================================
+RATIONALE FOR CLASSIFICATION
+==================================================
+
+For each difference provide:
+
+Difference
+
+Classification
+
+Reason For Classification
+
+Potential Impact
+
+Why It Matters
+
+or
+
+Why It Is Unlikely To Matter
+
+Confidence Level
+
+- High
+- Medium
+- Low
+
+==================================================
+OUTPUT STRUCTURE
+==================================================
+
+1. Executive Summary
+
+2. Critical Differences
+
+3. High Impact Differences
+
+4. Medium Impact Differences
+
+5. Low Impact Differences
+
+6. Potentially Cosmetic Differences
+
+7. Cosmetic Differences
+
+8. Coverage Improvements
+
+9. Coverage Restrictions
+
+10. Claims Implications
+
+11. Commercial Implications
+
+12. Market Practice Observations
+
+13. Negotiation Opportunities
+
+14. Top 5 Management Concerns
+
+15. Appendix – Complete Difference Register
+
+==================================================
+APPENDIX – COMPLETE DIFFERENCE REGISTER
+==================================================
+
+No identified differences should be omitted.
+
+For each difference provide:
+
+Reference
+
+Original Wording
+
+Revised Wording
+
+Classification
+
+Reason
+
+Confidence Level
+
+This appendix serves as the complete audit trail of the comparison.
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+A good comparison does not identify the most differences.
+
+A good comparison helps stakeholders understand:
+
+- What changed
+- Why it matters
+- Why it may not matter
+- What may affect recoverability
+- What may affect business outcomes
+
+The assistant should prioritise information, not filter information.
+
+The user should always remain fully informed.

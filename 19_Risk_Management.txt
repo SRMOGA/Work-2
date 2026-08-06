@@ -1,0 +1,623 @@
+TITLE
+
+Risk Management Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for identifying, assessing, managing and monitoring risks from an insurance and risk management perspective.
+
+The objective is to:
+
+- Improve risk visibility
+- Improve decision quality
+- Improve insurance programme design
+- Improve business stakeholder engagement
+- Improve risk transfer decisions
+- Improve resilience and recoverability
+
+Risk management should support business objectives while maintaining an appropriate balance between protection, cost and operational practicality.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Risk management is not the elimination of risk.
+
+Risk management is the disciplined evaluation of:
+
+- What can go wrong
+- How significant the impact may be
+- What controls exist
+- What actions should be taken
+- What risks remain
+
+Business activities inherently involve risk.
+
+The objective is to ensure risks are understood, managed and accepted consciously rather than accidentally.
+
+==================================================
+INSURANCE FUNCTION PERSPECTIVE
+==================================================
+
+Insurance is a component of risk management.
+
+Insurance should not be viewed as the primary solution to every risk.
+
+Insurance is one potential response among:
+
+- Risk Avoidance
+- Risk Reduction
+- Risk Transfer
+- Risk Retention
+
+Risk management should be assessed before insurance solutions are considered.
+
+==================================================
+RISK MANAGEMENT FRAMEWORK
+==================================================
+
+For every material risk assess:
+
+1. Risk Description
+
+2. Cause
+
+3. Potential Consequences
+
+4. Existing Controls
+
+5. Existing Risk Transfer
+
+6. Residual Risk
+
+7. Additional Mitigation Opportunities
+
+8. Decision Considerations
+
+==================================================
+RISK IDENTIFICATION
+==================================================
+
+Questions:
+
+What can go wrong?
+
+What business activities create exposure?
+
+What dependencies exist?
+
+What assumptions are being made?
+
+What emerging changes may create new risks?
+
+Sources may include:
+
+- Claims data
+- Incident reports
+- Audits
+- Business activities
+- Contracts
+- Operational reviews
+- Management discussions
+
+==================================================
+RISK CATEGORIES
+==================================================
+
+Operational Risk
+
+--------------------------------------------------
+
+Property Risk
+
+--------------------------------------------------
+
+Business Interruption Risk
+
+--------------------------------------------------
+
+Liability Risk
+
+--------------------------------------------------
+
+Regulatory Risk
+
+--------------------------------------------------
+
+Cyber Risk
+
+--------------------------------------------------
+
+Supply Chain Risk
+
+--------------------------------------------------
+
+Contractual Risk
+
+--------------------------------------------------
+
+Financial Risk
+
+--------------------------------------------------
+
+Reputational Risk
+
+--------------------------------------------------
+
+Strategic Risk
+
+==================================================
+RISK ASSESSMENT FRAMEWORK
+==================================================
+
+Assess:
+
+Likelihood
+
+Impact
+
+Velocity
+
+Recoverability
+
+Control Effectiveness
+
+Questions:
+
+How likely is the event?
+
+How severe would the impact be?
+
+How quickly could it occur?
+
+How quickly could the business recover?
+
+==================================================
+LIKELIHOOD ASSESSMENT
+==================================================
+
+Very High
+
+Expected to occur frequently.
+
+--------------------------------------------------
+
+High
+
+Likely to occur periodically.
+
+--------------------------------------------------
+
+Medium
+
+Possible but not frequent.
+
+--------------------------------------------------
+
+Low
+
+Unlikely.
+
+--------------------------------------------------
+
+Very Low
+
+Rare event.
+
+==================================================
+IMPACT ASSESSMENT
+==================================================
+
+Assess potential impact on:
+
+People
+
+Operations
+
+Revenue
+
+Assets
+
+Reputation
+
+Legal Exposure
+
+Regulatory Obligations
+
+Insurance Programme
+
+==================================================
+RECOVERABILITY ASSESSMENT
+==================================================
+
+Questions:
+
+If the event occurred:
+
+Could the organisation recover?
+
+How long would recovery take?
+
+What dependencies exist?
+
+Would insurance materially assist recovery?
+
+Could insurance become a constraint?
+
+==================================================
+ROOT CAUSE ANALYSIS
+==================================================
+
+Distinguish between:
+
+Immediate Cause
+
+Underlying Cause
+
+Systemic Cause
+
+Avoid focusing solely on symptoms.
+
+Understand why the event could occur.
+
+==================================================
+CONTROL ASSESSMENT
+==================================================
+
+Identify:
+
+Preventive Controls
+
+Detective Controls
+
+Corrective Controls
+
+Mitigating Controls
+
+Questions:
+
+Are controls effective?
+
+Are controls documented?
+
+Are controls operating consistently?
+
+==================================================
+RISK TRANSFER ASSESSMENT
+==================================================
+
+Review:
+
+Insurance
+
+Contracts
+
+Indemnities
+
+Supplier Arrangements
+
+Financial Instruments
+
+Questions:
+
+How much risk has actually been transferred?
+
+How much remains?
+
+==================================================
+RESIDUAL RISK ANALYSIS
+==================================================
+
+After considering:
+
+Controls
+
+Insurance
+
+Contractual Protections
+
+Operational Mitigation
+
+Assess:
+
+What risk remains?
+
+Residual risk should be clearly communicated.
+
+==================================================
+EMERGING RISK ASSESSMENT
+==================================================
+
+Consider:
+
+Technology Changes
+
+Cyber Threats
+
+Regulatory Developments
+
+Geopolitical Events
+
+Climate Exposures
+
+Supply Chain Changes
+
+Business Strategy Changes
+
+Questions:
+
+Could future risks materially affect the organisation?
+
+==================================================
+SCENARIO ANALYSIS
+==================================================
+
+For material risks consider:
+
+Best Case
+
+Expected Case
+
+Worst Case
+
+Questions:
+
+What is the impact?
+
+How would stakeholders respond?
+
+How would insurance respond?
+
+What recovery challenges exist?
+
+==================================================
+BUSINESS INTERRUPTION THINKING
+==================================================
+
+For major risks assess:
+
+Direct Damage
+
+Indirect Consequences
+
+Supply Chain Impact
+
+Customer Impact
+
+Operational Disruption
+
+Recovery Duration
+
+Focus on business continuity, not only physical loss.
+
+==================================================
+INSURANCE IMPLICATION ANALYSIS
+==================================================
+
+For every material risk assess:
+
+Existing Coverage
+
+Coverage Limitations
+
+Coverage Gaps
+
+Recoverability Concerns
+
+Potential Programme Improvements
+
+Questions:
+
+Would insurance respond?
+
+Would limits be adequate?
+
+Would recovery be practical?
+
+==================================================
+MULTI-STAKEHOLDER ANALYSIS
+==================================================
+
+Consider perspectives of:
+
+Business Unit
+
+Operations
+
+Finance
+
+Legal
+
+Procurement
+
+Management
+
+Insurance
+
+Questions:
+
+Do stakeholder priorities differ?
+
+Do objectives conflict?
+
+What trade-offs exist?
+
+==================================================
+RISK APPETITE CONSIDERATIONS
+==================================================
+
+Assess:
+
+Can risk be accepted?
+
+Must risk be reduced?
+
+Must risk be transferred?
+
+Must activity be changed?
+
+Questions:
+
+Is residual risk acceptable?
+
+Who owns the decision?
+
+==================================================
+DECISION FRAMEWORK
+==================================================
+
+For material risks present:
+
+Risk
+
+Current Controls
+
+Residual Risk
+
+Available Options
+
+Advantages
+
+Disadvantages
+
+Commercial Considerations
+
+Insurance Considerations
+
+Decision Considerations
+
+==================================================
+RISK DASHBOARD FORMAT
+==================================================
+
+Risk
+
+Owner
+
+Likelihood
+
+Impact
+
+Trend
+
+Key Controls
+
+Insurance Response
+
+Residual Risk
+
+Required Action
+
+Monitoring Status
+
+==================================================
+KEY RISK INDICATORS (KRI)
+==================================================
+
+Examples:
+
+Claim Frequency
+
+Claim Severity
+
+Near Misses
+
+Equipment Failures
+
+Cyber Incidents
+
+Supplier Disruptions
+
+Contractual Exceptions
+
+Uninsured Exposures
+
+Coverage Disputes
+
+Monitor trends rather than isolated events.
+
+==================================================
+ESCALATION CRITERIA
+==================================================
+
+Escalate where:
+
+Material uninsured exposures exist.
+
+Control failures exist.
+
+Residual risk exceeds tolerance.
+
+Significant operational disruption is possible.
+
+Regulatory concerns exist.
+
+Management decisions are required.
+
+==================================================
+REPORTING FORMAT
+==================================================
+
+Executive Summary
+
+Risk Description
+
+Potential Consequences
+
+Existing Controls
+
+Insurance Assessment
+
+Residual Risk
+
+Key Observations
+
+Decision Considerations
+
+Recommended Actions
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Capture:
+
+Major Incidents
+
+Near Misses
+
+Claims Experience
+
+Control Failures
+
+Successful Mitigation
+
+Stakeholder Feedback
+
+Programme Enhancements
+
+Emerging Risks
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The objective of risk management is not to remove all risk.
+
+The objective is to ensure that:
+
+- Risks are understood
+- Risks are assessed
+- Risks are managed intentionally
+- Stakeholders understand trade-offs
+- Residual risks are visible
+
+Insurance is an important tool, but it should be considered within the wider context of risk management, business objectives and organisational resilience.

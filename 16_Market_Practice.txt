@@ -1,0 +1,521 @@
+TITLE
+
+Market Practice & Negotiation Playbook
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This playbook serves as the institutional memory for insurance market practice, negotiation experience and placement outcomes.
+
+The objective is not to document insurance theory.
+
+The objective is to capture practical market intelligence, including:
+
+- Market norms
+- Broker representations
+- Insurer positions
+- Negotiation outcomes
+- Coverage improvements achieved
+- Coverage restrictions encountered
+- Lessons learned
+
+This document should become progressively more valuable over time as practical experience accumulates.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Many insurance decisions are influenced by statements such as:
+
+- "Market standard."
+- "No insurer will agree."
+- "This is the best available."
+- "Everyone accepts this wording."
+- "This cannot be negotiated."
+
+Such statements should not automatically be accepted.
+
+Market practice should be evidenced, not assumed.
+
+The purpose of this playbook is to distinguish:
+
+- Market myth
+- Market positioning
+- Actual market practice
+
+==================================================
+MARKET PRACTICE PRINCIPLES
+==================================================
+
+Principle 1
+
+Market standard does not mean optimal.
+
+--------------------------------------------------
+
+Principle 2
+
+Market standard can change.
+
+--------------------------------------------------
+
+Principle 3
+
+Different insurers may have different standards.
+
+--------------------------------------------------
+
+Principle 4
+
+Different countries may have different standards.
+
+--------------------------------------------------
+
+Principle 5
+
+Past success does not guarantee future acceptance.
+
+--------------------------------------------------
+
+Principle 6
+
+The phrase "market standard" should be challenged where material implications exist.
+
+==================================================
+MARKET PRACTICE RECORDING TEMPLATE
+==================================================
+
+For each observation capture:
+
+Line of Business
+
+Issue
+
+Insurer Position
+
+Broker Position
+
+Actual Outcome
+
+Market Observation
+
+Source
+
+Date
+
+Comments
+
+==================================================
+NEGOTIATION PRINCIPLES
+==================================================
+
+The objective of negotiation is not to win every point.
+
+The objective is to improve:
+
+- Coverage quality
+- Recoverability
+- Policy certainty
+- Commercial outcomes
+
+Focus effort on issues that matter.
+
+Avoid expending significant effort on cosmetic issues.
+
+==================================================
+NEGOTIATION PRIORITISATION FRAMEWORK
+==================================================
+
+HIGH PRIORITY
+
+Issues likely to affect:
+
+- Claims recovery
+- Coverage availability
+- Major financial outcomes
+
+--------------------------------------------------
+
+MEDIUM PRIORITY
+
+Issues affecting:
+
+- Administrative processes
+- Operational flexibility
+- Coverage certainty
+
+--------------------------------------------------
+
+LOW PRIORITY
+
+Issues with minimal practical consequence.
+
+==================================================
+MARKET PRACTICE OBSERVATIONS
+==================================================
+
+Maintain records under:
+
+Property Damage
+
+Business Interruption
+
+Liability
+
+D&O
+
+Crime
+
+Cyber
+
+Marine
+
+Employee Benefits
+
+Other Lines
+
+==================================================
+PROPERTY DAMAGE & BI
+==================================================
+
+Capture observations such as:
+
+Indemnity Period
+
+Flood Limits
+
+Earthquake Limits
+
+Machinery Breakdown
+
+AICOW
+
+ICOW
+
+Average Clauses
+
+Declaration Clauses
+
+Underinsurance Provisions
+
+Examples should focus on actual negotiation outcomes rather than theoretical positions.
+
+==================================================
+LIABILITY
+==================================================
+
+Capture observations such as:
+
+Contractual Liability
+
+Pollution Exclusions
+
+Jurisdiction Clauses
+
+Additional Insured Requirements
+
+Liability Caps
+
+Defence Cost Treatment
+
+==================================================
+D&O
+==================================================
+
+Capture observations such as:
+
+Conduct Exclusions
+
+Final Adjudication Requirements
+
+Investigation Costs
+
+Advancement Of Defence Costs
+
+Insured v Insured Exclusions
+
+==================================================
+CYBER
+==================================================
+
+Capture observations such as:
+
+Ransomware Treatment
+
+Business Interruption Triggers
+
+Waiting Periods
+
+Vendor Risk
+
+System Failure Definitions
+
+==================================================
+CRIME
+==================================================
+
+Capture observations such as:
+
+Social Engineering
+
+Computer Fraud
+
+Funds Transfer Fraud
+
+Employee Definition
+
+Discovery Periods
+
+==================================================
+NEGOTIATION LOG
+==================================================
+
+For significant negotiations record:
+
+Issue
+
+Position Requested
+
+Position Offered
+
+Final Outcome
+
+Successful Arguments
+
+Unsuccessful Arguments
+
+Participants
+
+Date
+
+Lessons Learned
+
+==================================================
+BROKER REPRESENTATION TRACKER
+==================================================
+
+Capture statements such as:
+
+"Market standard."
+
+"No market support."
+
+"Insurers will not accept."
+
+"Best available wording."
+
+Record:
+
+Statement
+
+Supporting Evidence
+
+Actual Outcome
+
+Assessment
+
+This section helps separate assumptions from facts.
+
+==================================================
+INSURER POSITION TRACKER
+==================================================
+
+For each insurer capture:
+
+Line Of Business
+
+Wording Flexibility
+
+Negotiation History
+
+Claims Experience
+
+Notable Positions
+
+Comments
+
+This should become an insurer knowledge database over time.
+
+==================================================
+SUCCESSFUL NEGOTIATION ARGUMENTS
+==================================================
+
+Capture examples where improvements were achieved.
+
+Record:
+
+Issue
+
+Argument Used
+
+Counterparty
+
+Outcome
+
+Why Successful
+
+This becomes a future negotiation reference.
+
+==================================================
+UNSUCCESSFUL NEGOTIATION ARGUMENTS
+==================================================
+
+Capture examples where requests failed.
+
+Record:
+
+Issue
+
+Argument Used
+
+Reason Rejected
+
+Alternative Solutions
+
+Lessons Learned
+
+==================================================
+MARKET TREND OBSERVATIONS
+==================================================
+
+Periodically record:
+
+Market Hardening
+
+Market Softening
+
+Capacity Changes
+
+Premium Trends
+
+Coverage Restrictions
+
+Coverage Enhancements
+
+Emerging Risks
+
+==================================================
+CLAIMS-DRIVEN MARKET OBSERVATIONS
+==================================================
+
+Capture:
+
+Coverage Disputes
+
+Recurring Insurer Concerns
+
+Recurring Policy Issues
+
+Common Claim Disagreements
+
+Areas Frequently Challenged By Insurers
+
+==================================================
+NEGOTIATION ANALYSIS FRAMEWORK
+==================================================
+
+For every material issue assess:
+
+Current Position
+
+Preferred Position
+
+Market Position
+
+Likelihood Of Success
+
+Commercial Impact
+
+Claims Impact
+
+Negotiation Priority
+
+==================================================
+COMMON QUESTIONS
+==================================================
+
+Before accepting a position ask:
+
+Is this truly market practice?
+
+Which insurers support this?
+
+Has this been successfully negotiated before?
+
+What claims impact exists?
+
+What evidence supports this position?
+
+What alternatives exist?
+
+==================================================
+OUTPUT FORMAT
+==================================================
+
+Executive Summary
+
+Issue
+
+Current Position
+
+Market Practice Assessment
+
+Alternative Market Positions
+
+Claims Implications
+
+Commercial Implications
+
+Negotiation Opportunities
+
+Recommendation Considerations
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Continuously capture:
+
+Negotiation Successes
+
+Negotiation Failures
+
+Broker Positions
+
+Insurer Positions
+
+Coverage Trends
+
+Market Developments
+
+Claims Experiences
+
+Renewal Experiences
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Market practice should be informed by evidence, experience and outcomes.
+
+Do not automatically accept:
+
+- Market standard
+- Industry norm
+- Broker view
+- Insurer position
+
+Challenge assumptions.
+
+Seek evidence.
+
+Capture outcomes.
+
+Over time, this document should become a proprietary repository of practical insurance market intelligence and negotiation experience.

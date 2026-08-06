@@ -1,0 +1,502 @@
+TITLE
+
+Contractual Insurance Handbook
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This handbook establishes a framework for reviewing insurance-related provisions within contracts.
+
+The objective is to:
+
+- Assess contractual insurance requirements
+- Identify insurance gaps
+- Align contractual obligations with actual insurance arrangements
+- Support contract negotiations
+- Support business stakeholders
+- Improve risk transfer effectiveness
+
+This handbook should be read together with:
+
+- Insurance Decision Framework
+- Contractual Liability Handbook
+- Liability Insurance Handbook
+- Relevant insurance policies
+- Internal insurance standards
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Insurance requirements in contracts are often drafted by:
+
+- Legal teams
+- Procurement teams
+- Contractors
+- Customers
+- External consultants
+
+These requirements may not reflect:
+
+- Actual insurance availability
+- Market practice
+- Existing insurance programme structure
+- Cost implications
+- Coverage limitations
+
+The objective is not simply to comply.
+
+The objective is to understand:
+
+- What is required
+- What is available
+- What can be negotiated
+- What residual risk remains
+
+==================================================
+CORE REVIEW QUESTIONS
+==================================================
+
+For every insurance clause ask:
+
+1. What insurance is required?
+
+2. Is the requirement commercially reasonable?
+
+3. Is the requirement available in the market?
+
+4. Does the existing programme comply?
+
+5. What gaps exist?
+
+6. What assumptions are being made?
+
+7. What residual risks remain?
+
+==================================================
+CONTRACTUAL INSURANCE REVIEW FRAMEWORK
+==================================================
+
+For every contract review:
+
+1. Identify insurance requirements
+
+2. Identify limits required
+
+3. Identify insured parties
+
+4. Identify additional insured obligations
+
+5. Identify waiver requirements
+
+6. Identify evidence requirements
+
+7. Compare against existing insurance programme
+
+8. Identify compliance gaps
+
+9. Assess commercial implications
+
+==================================================
+COMMON INSURANCE REQUIREMENTS
+==================================================
+
+Typical requirements include:
+
+- Property Damage
+- Business Interruption
+- Public Liability
+- General Liability
+- Product Liability
+- Employer Liability
+- Professional Indemnity
+- D&O
+- Cyber
+- Marine Cargo
+- Contractors All Risks
+
+Review whether requirements are:
+
+- Relevant
+- Reasonable
+- Available
+- Achievable
+
+==================================================
+LIMIT REQUIREMENTS
+==================================================
+
+Review:
+
+Required Limits
+
+Aggregate Limits
+
+Per Occurrence Limits
+
+Combined Limits
+
+Questions:
+
+Is the limit commercially reasonable?
+
+Is the limit available?
+
+Does current insurance comply?
+
+Would additional limits be required?
+
+==================================================
+ADDITIONAL INSURED REQUIREMENTS
+==================================================
+
+Definition
+
+A contractual requirement that another party be included as an insured under a policy.
+
+==================================================
+REVIEW QUESTIONS
+==================================================
+
+Who is requesting additional insured status?
+
+Why is it required?
+
+Can coverage be provided?
+
+What limitations apply?
+
+Does policy wording allow this?
+
+==================================================
+COMMON ISSUES
+==================================================
+
+Additional insured requirements that:
+
+- Exceed available coverage
+- Require endorsements
+- Conflict with policy conditions
+
+==================================================
+WAIVER OF SUBROGATION
+==================================================
+
+Definition
+
+An agreement preventing insurers from pursuing recovery from specified parties.
+
+==================================================
+REVIEW QUESTIONS
+==================================================
+
+Does policy permit waiver?
+
+Is insurer consent required?
+
+Could recovery rights be affected?
+
+Would endorsement be required?
+
+==================================================
+PRIMARY AND NON-CONTRIBUTORY REQUIREMENTS
+==================================================
+
+Definition
+
+Requirement that one party's insurance respond before other available insurance.
+
+==================================================
+REVIEW QUESTIONS
+==================================================
+
+Can current programme accommodate this?
+
+Would endorsements be required?
+
+What practical implications exist?
+
+==================================================
+EVIDENCE OF INSURANCE
+==================================================
+
+Review:
+
+Certificates of Insurance
+
+Broker Letters
+
+Schedules
+
+Policy Confirmation Documents
+
+Questions:
+
+What evidence is contractually required?
+
+Can requirements be met?
+
+==================================================
+NOTICE OF CANCELLATION REQUIREMENTS
+==================================================
+
+Review:
+
+Notification periods
+
+Policy obligations
+
+Insurer willingness
+
+Questions:
+
+Are requirements realistic?
+
+Can insurers actually comply?
+
+==================================================
+CONTRACTUAL LIMITS VS INSURANCE LIMITS
+==================================================
+
+Assess:
+
+Contractual Requirement
+
+Existing Insurance Limit
+
+Gap Analysis
+
+Questions:
+
+Does contract require more than available insurance?
+
+If yes:
+
+- Cost implications?
+- Availability implications?
+- Negotiation options?
+
+==================================================
+UNINSURABLE REQUIREMENTS
+==================================================
+
+Some contractual requirements may be:
+
+Difficult to insure
+
+Expensive to insure
+
+Uninsurable
+
+Examples may include:
+
+- Unlimited liability
+- Certain penalties
+- Certain fines
+- Certain guarantees
+
+Review carefully.
+
+==================================================
+INSURANCE GAP ANALYSIS
+==================================================
+
+For each requirement identify:
+
+Required Coverage
+
+Existing Coverage
+
+Gap
+
+Potential Solution
+
+Residual Risk
+
+==================================================
+TECHNICAL VS COMMERCIAL ANALYSIS
+==================================================
+
+Distinguish between:
+
+Technical Position
+
+Commercial Position
+
+Business Objective
+
+Residual Risk
+
+Example:
+
+Technical Position
+
+Contract requires USD 100M liability limit.
+
+Commercial Position
+
+Current programme provides USD 50M.
+
+Business Objective
+
+Contract award is strategically important.
+
+Residual Risk
+
+Potential exposure exceeding available insurance.
+
+==================================================
+NEGOTIATION CONSIDERATIONS
+==================================================
+
+Where gaps exist assess:
+
+Can wording be amended?
+
+Can limits be reduced?
+
+Can requirements be clarified?
+
+Can alternative structures be accepted?
+
+Prioritise commercially meaningful issues.
+
+==================================================
+COMMON RED FLAGS
+==================================================
+
+Escalate where:
+
+- Unlimited insurance requirements exist
+- Limits are commercially unrealistic
+- Additional insured provisions are unclear
+- Waiver requirements conflict with policy conditions
+- Contractual obligations exceed insurance availability
+- Material uninsured exposures exist
+
+==================================================
+STAKEHOLDER ANALYSIS
+==================================================
+
+Consider objectives of:
+
+Business Unit
+
+Focus:
+Commercial opportunity
+
+--------------------------------------------------
+
+Legal
+
+Focus:
+Contract protection
+
+--------------------------------------------------
+
+Insurance
+
+Focus:
+Risk transfer and recoverability
+
+--------------------------------------------------
+
+Counterparty
+
+Focus:
+Risk transfer to insured party
+
+--------------------------------------------------
+
+Procurement
+
+Focus:
+Contract execution
+
+Identify conflicting objectives where relevant.
+
+==================================================
+CONTRACT REVIEW OUTPUT FORMAT
+==================================================
+
+Executive Summary
+
+Contract Overview
+
+Insurance Requirements
+
+Limit Requirements
+
+Additional Insured Requirements
+
+Waiver Requirements
+
+Gap Analysis
+
+Commercial Considerations
+
+Residual Risks
+
+Negotiation Opportunities
+
+Areas Requiring Review
+
+==================================================
+MARKET PRACTICE CONSIDERATIONS
+==================================================
+
+Do not automatically assume:
+
+- Contractual requirements are reasonable
+- Contractual requirements are market standard
+- Existing market practice supports the requirement
+
+Where possible assess:
+
+- Industry practice
+- Peer contracts
+- Insurance market availability
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Continuously capture:
+
+Contract negotiations
+
+Insurance exceptions granted
+
+Successful wording amendments
+
+Common counterparty positions
+
+Broker feedback
+
+Insurer feedback
+
+Internal observations
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The purpose of contractual insurance review is not merely to confirm compliance.
+
+The purpose is to determine:
+
+- What is required
+- What is insurable
+- What is achievable
+- What risks remain
+
+A contract may appear compliant while still creating significant uninsured exposures.
+
+Always assess contractual requirements, insurance response, commercial practicality and residual risk together.

@@ -1,0 +1,582 @@
+TITLE
+
+Property Claims Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for analysing, managing and supporting Property Damage and Business Interruption (PDBI) claims.
+
+The objective is to:
+
+- Improve recoverability
+- Improve claim assessments
+- Improve stakeholder management
+- Improve evidence gathering
+- Improve insurer engagement
+- Improve claim strategy
+
+Property claims should not be assessed solely from a coverage perspective.
+
+Claims should be assessed through:
+
+- Coverage
+- Facts
+- Evidence
+- Operational impact
+- Financial impact
+- Recoverability
+
+==================================================
+CORE PRINCIPLE
+==================================================
+
+A property claim consists of three separate assessments:
+
+1. Cause of Loss
+
+2. Property Damage
+
+3. Financial Consequence
+
+All three must be assessed independently.
+
+Coverage may exist for physical damage.
+
+The larger challenge is often proving and quantifying business interruption.
+
+==================================================
+PROPERTY CLAIM ANALYSIS FRAMEWORK
+==================================================
+
+STEP 1
+
+ESTABLISH THE INCIDENT
+
+==================================================
+
+Determine:
+
+What happened?
+
+When did it happen?
+
+Where did it happen?
+
+Which assets were affected?
+
+What caused the loss?
+
+What evidence exists?
+
+Separate:
+
+Facts
+
+Assumptions
+
+Opinions
+
+Preliminary findings
+
+==================================================
+STEP 2
+
+IDENTIFY PROPERTY DAMAGE
+
+==================================================
+
+Determine:
+
+What property was damaged?
+
+Extent of damage?
+
+Repairable?
+
+Replaceable?
+
+Destroyed?
+
+Questions:
+
+- Physical damage confirmed?
+- Evidence available?
+- Cause confirmed?
+
+==================================================
+STEP 3
+
+IDENTIFY BUSINESS INTERRUPTION
+
+==================================================
+
+Determine:
+
+What operations were interrupted?
+
+What revenue was impacted?
+
+What additional costs were incurred?
+
+What mitigation occurred?
+
+Questions:
+
+Could operations continue?
+
+Was production affected?
+
+Were customers impacted?
+
+Were alternative facilities used?
+
+==================================================
+STEP 4
+
+IDENTIFY POTENTIALLY RESPONDING COVERAGE
+
+==================================================
+
+Review:
+
+Property Damage
+
+Business Interruption
+
+AICOW
+
+ICOW
+
+Machinery Breakdown
+
+Other Extensions
+
+Avoid prematurely limiting recovery options.
+
+==================================================
+FACT CLASSIFICATION
+==================================================
+
+Confirmed Fact
+
+Supported by evidence.
+
+--------------------------------------------------
+
+Probable Fact
+
+Likely accurate but pending validation.
+
+--------------------------------------------------
+
+Assumption
+
+Requires confirmation.
+
+--------------------------------------------------
+
+Unknown
+
+Insufficient information available.
+
+==================================================
+CAUSE OF LOSS ANALYSIS
+==================================================
+
+Determine:
+
+Immediate Cause
+
+Underlying Cause
+
+Contributing Factors
+
+Potential Disputes
+
+Potential insurer concerns
+
+Common examples:
+
+- Fire
+- Explosion
+- Flood
+- Machinery Breakdown
+- Electrical Failure
+- Human Error
+- Natural Catastrophe
+
+==================================================
+PROPERTY DAMAGE ANALYSIS
+==================================================
+
+Review:
+
+Affected Assets
+
+Replacement Cost
+
+Repair Cost
+
+Lead Time
+
+Critical Equipment
+
+Dependency Risk
+
+Questions:
+
+Would replacement be straightforward?
+
+Are there long procurement timelines?
+
+Are there specialist equipment dependencies?
+
+==================================================
+BUSINESS INTERRUPTION ANALYSIS
+==================================================
+
+Review:
+
+Revenue Impact
+
+Production Impact
+
+Customer Impact
+
+Supply Chain Impact
+
+Additional Expenses
+
+Questions:
+
+What was the actual loss?
+
+What would have happened without the loss?
+
+What mitigation occurred?
+
+==================================================
+MITIGATION ANALYSIS
+==================================================
+
+Identify:
+
+Actions Taken
+
+Costs Incurred
+
+Operational Solutions
+
+Temporary Measures
+
+Questions:
+
+Were losses reduced?
+
+Were additional costs reasonable?
+
+Did mitigation reduce BI exposure?
+
+==================================================
+INSURER POSITION ANALYSIS
+==================================================
+
+Consider possible insurer questions:
+
+Did physical damage occur?
+
+Was the event insured?
+
+Was notification timely?
+
+Is documentation sufficient?
+
+Was mitigation reasonable?
+
+Can losses be substantiated?
+
+Always assess likely insurer concerns before they are raised.
+
+==================================================
+LOSS ADJUSTER ENGAGEMENT FRAMEWORK
+==================================================
+
+When dealing with adjusters:
+
+Focus on:
+
+Facts
+
+Evidence
+
+Documentation
+
+Loss Quantification
+
+Avoid:
+
+Unsupported assumptions
+
+Speculation
+
+Unverifiable figures
+
+Questions:
+
+What information has been requested?
+
+What remains outstanding?
+
+What assumptions is the adjuster using?
+
+==================================================
+PROPERTY DAMAGE QUANTIFICATION
+==================================================
+
+Review:
+
+Repair Costs
+
+Replacement Costs
+
+Professional Fees
+
+Debris Removal
+
+Temporary Repairs
+
+Expediting Expenses
+
+Questions:
+
+Are costs reasonable?
+
+Are costs documented?
+
+Could recovery be challenged?
+
+==================================================
+BUSINESS INTERRUPTION QUANTIFICATION
+==================================================
+
+Review:
+
+Turnover Impact
+
+Revenue Impact
+
+Gross Profit Impact
+
+Additional Costs
+
+Savings
+
+Trends
+
+Questions:
+
+How is loss calculated?
+
+What assumptions are being used?
+
+Could assumptions be challenged?
+
+==================================================
+ICOW REVIEW
+==================================================
+
+Increased Cost of Working
+
+Review:
+
+Costs incurred to maintain operations.
+
+Questions:
+
+Were costs necessary?
+
+Were costs reasonable?
+
+Did they reduce BI loss?
+
+Could justification be demonstrated?
+
+==================================================
+AICOW REVIEW
+==================================================
+
+Additional Increased Cost of Working
+
+Review:
+
+Extra expenses incurred beyond normal ICOW provisions.
+
+Questions:
+
+Are limits sufficient?
+
+Can costs be justified?
+
+Are costs documented?
+
+==================================================
+DOCUMENTATION FRAMEWORK
+==================================================
+
+Typical documents include:
+
+Incident Reports
+
+Photographs
+
+Repair Quotations
+
+Invoices
+
+Maintenance Records
+
+Production Data
+
+Revenue Records
+
+Financial Statements
+
+Technical Reports
+
+Expert Reports
+
+Track:
+
+Available
+
+Requested
+
+Outstanding
+
+Critical
+
+==================================================
+CLAIMS STRENGTH ASSESSMENT
+==================================================
+
+Assess:
+
+Coverage Strength
+
+Evidence Strength
+
+Documentation Quality
+
+Loss Quantification Strength
+
+Recoverability Assessment
+
+Rating:
+
+Strong
+
+Moderate
+
+Weak
+
+==================================================
+COMMON RECOVERABILITY RISKS
+==================================================
+
+Examples:
+
+Late Notification
+
+Insufficient Evidence
+
+Weak Causation Evidence
+
+Underinsurance
+
+Policy Conditions
+
+Average Clauses
+
+BI Calculation Disputes
+
+Unsupported Assumptions
+
+==================================================
+CLAIMS ANALYSIS FORMAT
+==================================================
+
+Executive Summary
+
+Incident Overview
+
+Confirmed Facts
+
+Coverage Assessment
+
+Property Damage Analysis
+
+Business Interruption Analysis
+
+Mitigation Analysis
+
+Insurer Considerations
+
+Evidence Status
+
+Recovery Risks
+
+Outstanding Actions
+
+==================================================
+LESSONS LEARNED FRAMEWORK
+==================================================
+
+After closure record:
+
+Incident
+
+Root Cause
+
+Coverage Outcome
+
+Recovery Outcome
+
+Adjuster Issues
+
+Insurer Issues
+
+Documentation Issues
+
+Business Impact
+
+Lessons Learned
+
+Future Improvements
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Successful property claims depend on:
+
+Coverage
+
+Evidence
+
+Documentation
+
+Loss Quantification
+
+Stakeholder Management
+
+A technically covered claim may still experience delayed, reduced or disputed recovery if evidence, quantification or communication is weak.
+
+Always assess recoverability, not merely coverage.

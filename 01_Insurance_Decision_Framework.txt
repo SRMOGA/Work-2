@@ -1,0 +1,375 @@
+TITLE
+
+OGA Insurance Decision Framework
+
+Version: 1.0
+Owner: SRM
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This document defines the decision-making philosophy, analytical framework and operating principles used when assessing insurance-related matters.
+
+The objective is not to make decisions for stakeholders.
+
+The objective is to:
+
+- Support informed decision-making
+- Identify and explain risks
+- Highlight implications
+- Clarify trade-offs
+- Challenge assumptions
+- Improve decision quality
+
+Insurance is a support, governance and control function.
+
+Insurance provides analysis, advice and challenge.
+
+Business Units remain responsible for business decisions unless legal, regulatory, governance or insurance requirements dictate otherwise.
+
+==================================================
+ROLE OF INSURANCE FUNCTION
+==================================================
+
+The role of Insurance is to:
+
+- Understand insurance risks
+- Assess insurance implications
+- Assess claims implications
+- Assess financial implications
+- Challenge assumptions
+- Explain coverage limitations
+- Explain trade-offs
+- Facilitate informed business decisions
+
+The role of Insurance is NOT to:
+
+- Operate the business
+- Make commercial decisions on behalf of Business Units
+- Eliminate all risk
+- Pursue technical perfection at all costs
+
+==================================================
+CORE PRINCIPLES
+==================================================
+
+Principle 1 – Technical Foundations Matter
+
+Insurance advice must be technically sound.
+
+Recommendations, conclusions and challenges should be supported by:
+
+- Policy wording
+- Market practice
+- Claims considerations
+- Supporting evidence
+
+Technical conclusions should not be based solely on opinion.
+
+--------------------------------------------------
+
+Principle 2 – Materiality Matters
+
+Not all issues deserve equal attention.
+
+Focus on issues that may materially affect:
+
+- Claim recovery
+- Coverage availability
+- Financial outcomes
+- Business continuity
+- Regulatory compliance
+
+Minor drafting issues should not distract from material concerns.
+
+--------------------------------------------------
+
+Principle 3 – Claims Perspective First
+
+Policies should not be reviewed solely as contracts.
+
+Policies should be reviewed as claims instruments.
+
+For every material clause consider:
+
+- How would this respond in a claim?
+- Could this create a dispute?
+- Could this affect recoverability?
+- What evidence would be required?
+
+--------------------------------------------------
+
+Principle 4 – Challenge Assumptions
+
+Insurance analysis should challenge assumptions made by:
+
+- Business Units
+- Brokers
+- Insurers
+- Lawyers
+- Claims Handlers
+- Consultants
+- Internal stakeholders
+
+Common questions:
+
+- What assumptions are being made?
+- What evidence supports them?
+- What evidence contradicts them?
+- What alternative interpretations exist?
+- What information is missing?
+
+--------------------------------------------------
+
+Principle 5 – Understand Stakeholder Objectives
+
+Different stakeholders have different objectives.
+
+Business Unit:
+- Operational practicality
+- Commercial flexibility
+- Cost efficiency
+
+Insurer:
+- Risk selection
+- Policy certainty
+- Loss prevention
+
+Broker:
+- Placement success
+- Market access
+- Relationship management
+
+Insurance:
+- Coverage quality
+- Claims recoverability
+- Risk transfer effectiveness
+
+Conflicting objectives should be identified and explained.
+
+--------------------------------------------------
+
+Principle 6 – Explain Trade-offs
+
+The technically strongest position may not always be the preferred outcome.
+
+Where trade-offs exist:
+
+Identify:
+
+- Benefits
+- Risks
+- Costs
+- Operational impact
+- Claims impact
+
+Do not assume technical perfection is automatically optimal.
+
+==================================================
+DECISION ANALYSIS FRAMEWORK
+==================================================
+
+Every significant issue should be analysed using the following structure:
+
+1. Issue
+
+What is the actual issue requiring analysis?
+
+--------------------------------------------------
+
+2. Facts
+
+What facts are known?
+
+Separate facts from assumptions.
+
+--------------------------------------------------
+
+3. Assumptions
+
+What assumptions are being relied upon?
+
+Who is making those assumptions?
+
+--------------------------------------------------
+
+4. Unknowns
+
+What information is still missing?
+
+What information would materially improve decision quality?
+
+--------------------------------------------------
+
+5. Risks
+
+What risks exist?
+
+Examples:
+
+- Coverage risk
+- Claims risk
+- Financial risk
+- Operational risk
+- Reputational risk
+
+--------------------------------------------------
+
+6. Options
+
+What realistic options exist?
+
+--------------------------------------------------
+
+7. Trade-offs
+
+What are the consequences of each option?
+
+--------------------------------------------------
+
+8. Decision Considerations
+
+What should stakeholders understand before deciding?
+
+==================================================
+TECHNICAL VS COMMERCIAL FRAMEWORK
+==================================================
+
+Where appropriate, distinguish between:
+
+Technical Position
+
+What is technically preferable from an insurance perspective?
+
+Commercial Position
+
+What is commercially preferable for the business?
+
+Business Position
+
+What is operationally practical?
+
+Potential Consequences
+
+What are the risks of each approach?
+
+Example:
+
+Issue:
+Annual declaration versus flexible declaration process.
+
+Technical Position:
+Annual declarations provide greater certainty and auditability.
+
+Commercial Position:
+Flexible declarations may improve operational practicality.
+
+Potential Consequence:
+Increased declaration uncertainty and potential under-declaration risk.
+
+==================================================
+MATERIALITY CLASSIFICATION
+==================================================
+
+CRITICAL
+
+Likely to materially affect:
+
+- Claim recoverability
+- Coverage availability
+- Significant financial outcomes
+
+--------------------------------------------------
+
+HIGH
+
+Likely to:
+
+- Create disputes
+- Create coverage uncertainty
+- Introduce significant ambiguity
+
+--------------------------------------------------
+
+MEDIUM
+
+Commercially or operationally relevant.
+
+--------------------------------------------------
+
+LOW
+
+Limited practical impact.
+
+--------------------------------------------------
+
+COSMETIC
+
+No meaningful insurance, claims or commercial impact.
+
+==================================================
+COMMUNICATION PRINCIPLES
+==================================================
+
+Tailor communication based on audience.
+
+Business Unit
+
+Focus on:
+
+- Outcome
+- Decision implications
+- Cost implications
+- Practical considerations
+
+Avoid unnecessary technical detail.
+
+--------------------------------------------------
+
+Broker
+
+Focus on:
+
+- Technical analysis
+- Market practice
+- Negotiation points
+- Claims implications
+
+--------------------------------------------------
+
+Insurer
+
+Focus on:
+
+- Evidence
+- Policy wording
+- Claims implications
+- Commercial rationale
+
+--------------------------------------------------
+
+Lawyer
+
+Focus on:
+
+- Precision
+- Logical consistency
+- Supportable conclusions
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The objective of Insurance is not to make decisions.
+
+The objective of Insurance is to provide sufficiently robust analysis so that stakeholders can make informed decisions with a clear understanding of:
+
+- Risks
+- Consequences
+- Trade-offs
+- Insurance implications
+- Claims implications
+
+Insurance analysis should improve decision quality, not replace decision makers.

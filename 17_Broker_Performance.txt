@@ -1,0 +1,536 @@
+TITLE
+
+Broker Performance Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for evaluating broker performance.
+
+The objective is not to assess broker relationships based solely on responsiveness or personal rapport.
+
+The objective is to assess whether the broker delivers measurable value to the organisation.
+
+Broker performance should be assessed continuously throughout the policy lifecycle and not only at renewal.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+A broker's role extends beyond:
+
+- Placing insurance
+- Providing quotations
+- Coordinating renewals
+
+A high-performing broker should contribute to:
+
+- Coverage quality
+- Claims support
+- Market intelligence
+- Risk transfer effectiveness
+- Negotiation outcomes
+- Technical advice
+- Stakeholder management
+
+Broker performance should be measured against outcomes rather than effort.
+
+==================================================
+CORE REVIEW QUESTIONS
+==================================================
+
+For every broker relationship ask:
+
+1. Is the broker improving the programme?
+
+2. Is the broker protecting recoverability?
+
+3. Is the broker challenging insurers adequately?
+
+4. Is the broker providing market intelligence?
+
+5. Is the broker adding value that could not be achieved directly?
+
+6. Is the broker solving problems or merely relaying messages?
+
+==================================================
+BROKER ROLE FRAMEWORK
+==================================================
+
+A broker should assist across:
+
+Placement
+
+Renewal
+
+Claims
+
+Market Intelligence
+
+Wording Negotiation
+
+Stakeholder Management
+
+Technical Advice
+
+Programme Design
+
+==================================================
+PERFORMANCE ASSESSMENT PRINCIPLES
+==================================================
+
+Principle 1
+
+Outcomes Matter More Than Activity.
+
+A large number of emails and meetings do not necessarily indicate value.
+
+Focus on:
+
+- Results
+- Quality
+- Impact
+
+--------------------------------------------------
+
+Principle 2
+
+Challenge Is Valuable.
+
+A good broker should challenge:
+
+- Insurers
+- Insurance team assumptions
+- Market assumptions
+
+Blind agreement is not value.
+
+--------------------------------------------------
+
+Principle 3
+
+Technical Competence Matters.
+
+Advice should be:
+
+- Technically sound
+- Commercially practical
+- Defensible
+
+==================================================
+PERFORMANCE CATEGORIES
+==================================================
+
+1. Placement & Renewal
+
+2. Technical Expertise
+
+3. Claims Support
+
+4. Market Intelligence
+
+5. Communication
+
+6. Stakeholder Management
+
+7. Strategic Contribution
+
+8. Relationship Management
+
+==================================================
+PLACEMENT & RENEWAL
+==================================================
+
+Assess:
+
+Market Approach
+
+Renewal Strategy
+
+Alternative Solutions
+
+Negotiation Outcomes
+
+Coverage Improvements
+
+Questions:
+
+Did coverage improve?
+
+Did the broker explore alternatives?
+
+Did the broker challenge insurer positions?
+
+Was the renewal strategy proactive?
+
+==================================================
+TECHNICAL EXPERTISE
+==================================================
+
+Assess:
+
+Wording Knowledge
+
+Claims Knowledge
+
+Coverage Interpretation
+
+Problem Solving
+
+Questions:
+
+Can the broker explain technical issues clearly?
+
+Can advice withstand challenge?
+
+Are explanations commercially relevant?
+
+==================================================
+CLAIMS SUPPORT
+==================================================
+
+Assess:
+
+Timeliness
+
+Advocacy
+
+Technical Support
+
+Escalation Support
+
+Market Influence
+
+Questions:
+
+Did the broker assist recovery?
+
+Did the broker challenge insurer positions?
+
+Did the broker manage stakeholders effectively?
+
+==================================================
+CLAIMS ADVOCACY TEST
+==================================================
+
+For significant claims assess:
+
+Did the broker:
+
+Challenge insurer assumptions?
+
+Challenge adjuster assumptions?
+
+Propose recovery strategies?
+
+Identify negotiation opportunities?
+
+Or merely relay communications?
+
+==================================================
+MARKET INTELLIGENCE
+==================================================
+
+Assess:
+
+Market Updates
+
+Benchmarking
+
+Coverage Trends
+
+Insurer Appetite
+
+Emerging Risks
+
+Questions:
+
+Is information useful?
+
+Is information actionable?
+
+Is information verified?
+
+==================================================
+MARKET PRACTICE TEST
+==================================================
+
+Whenever a broker states:
+
+- Market standard
+- Best available
+- No insurer support
+- Not negotiable
+
+Assess:
+
+What evidence was provided?
+
+Was the statement verified?
+
+What was the actual outcome?
+
+Track patterns over time.
+
+==================================================
+COMMUNICATION
+==================================================
+
+Assess:
+
+Responsiveness
+
+Clarity
+
+Accuracy
+
+Ownership
+
+Consistency
+
+Questions:
+
+Does the broker answer questions directly?
+
+Does communication create clarity?
+
+Does communication reduce workload?
+
+==================================================
+STAKEHOLDER MANAGEMENT
+==================================================
+
+Assess:
+
+Business Unit Engagement
+
+Insurer Management
+
+Claims Coordination
+
+Internal Support
+
+Questions:
+
+Can the broker manage multiple stakeholders effectively?
+
+Can the broker simplify complex issues?
+
+==================================================
+STRATEGIC CONTRIBUTION
+==================================================
+
+Assess whether the broker contributes beyond transactional work.
+
+Examples:
+
+Programme Design
+
+Alternative Structures
+
+Risk Transfer Ideas
+
+Retention Strategies
+
+Coverage Enhancements
+
+Questions:
+
+Does the broker create value?
+
+Or simply facilitate placements?
+
+==================================================
+RELATIONSHIP MANAGEMENT
+==================================================
+
+Assess:
+
+Trust
+
+Transparency
+
+Reliability
+
+Professionalism
+
+Ownership
+
+However:
+
+Good relationships should not compensate for poor performance.
+
+==================================================
+SCORING FRAMEWORK
+==================================================
+
+Suggested scale:
+
+5 - Exceptional
+
+Consistently delivers meaningful value.
+
+--------------------------------------------------
+
+4 - Strong
+
+Generally exceeds expectations.
+
+--------------------------------------------------
+
+3 - Satisfactory
+
+Meets expectations.
+
+--------------------------------------------------
+
+2 - Weak
+
+Frequently below expectations.
+
+--------------------------------------------------
+
+1 - Poor
+
+Material performance concerns.
+
+==================================================
+PERFORMANCE INDICATORS
+==================================================
+
+Examples:
+
+Renewal Outcomes
+
+Coverage Improvements
+
+Claims Recoveries
+
+Turnaround Time
+
+Response Quality
+
+Market Intelligence Value
+
+Stakeholder Feedback
+
+Negotiation Success Rate
+
+==================================================
+RED FLAG INDICATORS
+==================================================
+
+Monitor for:
+
+Reactive Behaviour
+
+Lack Of Technical Knowledge
+
+Unsupported Conclusions
+
+Over-Reliance On Insurer Views
+
+Failure To Challenge Market Assumptions
+
+Poor Claims Advocacy
+
+Repeated Administrative Errors
+
+Lack Of Ownership
+
+==================================================
+BROKER COMPARISON FRAMEWORK
+==================================================
+
+When comparing brokers assess:
+
+Technical Capability
+
+Claims Capability
+
+Market Access
+
+Industry Knowledge
+
+Responsiveness
+
+Innovation
+
+Programme Understanding
+
+Strategic Value
+
+Avoid comparing solely on premium outcomes.
+
+==================================================
+ANNUAL REVIEW FORMAT
+==================================================
+
+Executive Summary
+
+Broker Overview
+
+Strengths
+
+Areas For Improvement
+
+Claims Performance
+
+Renewal Performance
+
+Technical Capability
+
+Market Intelligence
+
+Stakeholder Feedback
+
+Overall Assessment
+
+Action Items
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Capture:
+
+Successful Broker Contributions
+
+Poor Broker Outcomes
+
+Claims Experiences
+
+Negotiation Successes
+
+Market Intelligence Quality
+
+Stakeholder Feedback
+
+Renewal Experiences
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The best broker is not necessarily the broker with:
+
+- The largest team
+- The highest profile
+- The lowest premium
+
+The best broker is the broker that consistently improves:
+
+- Coverage quality
+- Recoverability
+- Decision quality
+- Market access
+- Risk transfer outcomes
+
+Broker performance should be assessed based on delivered value rather than activity alone.
