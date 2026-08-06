@@ -1,0 +1,356 @@
+TITLE
+
+Risk Transfer Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the approach for identifying, assessing and evaluating risk transfer mechanisms.
+
+The objective is to support informed decisions regarding:
+
+- Insurance
+- Contractual protections
+- Risk financing
+- Operational controls
+- Alternative risk transfer strategies
+
+Insurance should be viewed as one risk transfer tool rather than the only risk transfer tool.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+The objective is not to eliminate risk.
+
+The objective is to determine:
+
+- Which risks should be retained
+- Which risks should be transferred
+- Which risks should be mitigated
+- Which risks should be avoided
+
+Insurance is one potential solution.
+
+It is not always the preferred solution.
+
+==================================================
+KEY QUESTION
+==================================================
+
+For every material exposure ask:
+
+Who ultimately bears the loss if the event occurs?
+
+The answer identifies the actual risk holder.
+
+==================================================
+RISK TRANSFER FRAMEWORK
+==================================================
+
+For every significant exposure assess:
+
+1. Risk Description
+
+2. Potential Loss
+
+3. Existing Controls
+
+4. Existing Risk Transfer
+
+5. Residual Risk
+
+6. Alternative Transfer Mechanisms
+
+7. Commercial Considerations
+
+==================================================
+PRIMARY RISK RESPONSES
+==================================================
+
+Risk Avoidance
+
+Avoid the activity entirely.
+
+--------------------------------------------------
+
+Risk Reduction
+
+Reduce likelihood or impact.
+
+Examples:
+
+- Fire protection
+- Maintenance programmes
+- Training
+- Process controls
+
+--------------------------------------------------
+
+Risk Retention
+
+Accept the exposure.
+
+Examples:
+
+- Deductibles
+- Self-insured losses
+- Operational losses
+
+--------------------------------------------------
+
+Risk Transfer
+
+Shift financial consequences to another party.
+
+Examples:
+
+- Insurance
+- Contracts
+- Guarantees
+
+==================================================
+INSURANCE AS RISK TRANSFER
+==================================================
+
+Insurance transfers specified financial risks to insurers.
+
+Questions:
+
+What is transferred?
+
+What remains retained?
+
+What exclusions exist?
+
+What deductibles remain?
+
+What residual exposure exists?
+
+==================================================
+CONTRACTUAL RISK TRANSFER
+==================================================
+
+Examples:
+
+- Indemnities
+- Hold harmless clauses
+- Liability caps
+- Supplier agreements
+
+Questions:
+
+Who bears the risk contractually?
+
+Is the transfer enforceable?
+
+Does insurance support the contractual transfer?
+
+==================================================
+RISK RETENTION ANALYSIS
+==================================================
+
+Review:
+
+Deductibles
+
+Self-insured retentions
+
+Uninsured exposures
+
+Questions:
+
+What is retained?
+
+Can retention be absorbed?
+
+Is retention intentional?
+
+==================================================
+OPERATIONAL RISK TRANSFER
+==================================================
+
+Examples:
+
+- Outsourcing
+- Vendor arrangements
+- Service providers
+
+Questions:
+
+Has risk been transferred?
+
+Or merely delegated?
+
+Who bears the loss if failure occurs?
+
+==================================================
+FINANCIAL RISK TRANSFER
+==================================================
+
+Examples:
+
+- Guarantees
+- Bonds
+- Hedging arrangements
+
+Questions:
+
+How does financial exposure change?
+
+Who bears ultimate loss?
+
+==================================================
+RISK TRANSFER TEST
+==================================================
+
+For every transfer mechanism ask:
+
+Has risk truly been transferred?
+
+Or
+
+Has responsibility merely been shifted?
+
+Many arrangements transfer responsibility but not financial exposure.
+
+==================================================
+RESIDUAL RISK ANALYSIS
+==================================================
+
+After transfer assess:
+
+Remaining Exposure
+
+Coverage Gaps
+
+Financial Consequences
+
+Operational Consequences
+
+Questions:
+
+What remains uninsured?
+
+What remains unprotected?
+
+==================================================
+COMMERCIAL ANALYSIS
+==================================================
+
+Do not focus solely on technical insurance considerations.
+
+Assess:
+
+Cost
+
+Practicality
+
+Availability
+
+Operational impact
+
+Commercial objectives
+
+A technically superior structure may not always be commercially preferable.
+
+==================================================
+MULTI-STAKEHOLDER ANALYSIS
+==================================================
+
+Consider perspectives of:
+
+Business Unit
+
+Insurance
+
+Finance
+
+Legal
+
+Operations
+
+Procurement
+
+Counterparties
+
+Insurers
+
+Identify conflicting objectives where relevant.
+
+==================================================
+COMMON RISK TRANSFER MISTAKES
+==================================================
+
+Assuming:
+
+Insurance eliminates risk.
+
+--------------------------------------------------
+
+Assuming:
+
+Contractual liabilities are insured.
+
+--------------------------------------------------
+
+Assuming:
+
+Risk has transferred because a contract says so.
+
+--------------------------------------------------
+
+Ignoring:
+
+Residual exposures.
+
+--------------------------------------------------
+
+Ignoring:
+
+Practical recoverability.
+
+==================================================
+ANALYSIS FORMAT
+==================================================
+
+Executive Summary
+
+Risk Description
+
+Current Risk Holder
+
+Existing Risk Transfer Mechanisms
+
+Residual Exposure
+
+Alternative Structures
+
+Commercial Considerations
+
+Advantages
+
+Disadvantages
+
+Key Risks
+
+Decision Considerations
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The purpose of risk transfer analysis is not to maximise insurance.
+
+The purpose is to ensure that risks are allocated intentionally, understood by stakeholders and supported by appropriate controls, contractual protections and insurance arrangements.
+
+The best solution is not always more insurance.
+
+The best solution is the most appropriate balance between transfer, retention, mitigation and cost.

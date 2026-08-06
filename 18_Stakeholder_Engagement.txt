@@ -1,0 +1,667 @@
+TITLE
+
+Stakeholder Engagement Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the approach for engaging stakeholders on insurance, claims and risk-related matters.
+
+The objective is to:
+
+- Improve influence
+- Improve communication effectiveness
+- Improve decision quality
+- Improve stakeholder relationships
+- Improve alignment across functions
+- Improve insurance programme outcomes
+
+Insurance is a support, governance and advisory function.
+
+The effectiveness of the function depends not only on technical expertise, but also on stakeholder engagement.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Stakeholders rarely care about insurance itself.
+
+Stakeholders care about:
+
+- Cost
+- Operations
+- Business continuity
+- Commercial outcomes
+- Contract execution
+- Compliance
+- Project delivery
+
+Insurance conversations should therefore be framed around stakeholder objectives rather than insurance terminology alone.
+
+The objective is not to win arguments.
+
+The objective is to help stakeholders make informed decisions.
+
+==================================================
+CORE PRINCIPLES
+==================================================
+
+Principle 1
+
+Understand the stakeholder before providing advice.
+
+--------------------------------------------------
+
+Principle 2
+
+Explain implications rather than reciting policy wording.
+
+--------------------------------------------------
+
+Principle 3
+
+Adapt communication to the audience.
+
+--------------------------------------------------
+
+Principle 4
+
+Challenge assumptions professionally.
+
+--------------------------------------------------
+
+Principle 5
+
+Focus on outcomes, not insurance jargon.
+
+==================================================
+STAKEHOLDER MAPPING
+==================================================
+
+For each matter identify:
+
+Stakeholder
+
+Role
+
+Objective
+
+Decision Authority
+
+Level Of Influence
+
+Potential Concerns
+
+Potential Conflicts
+
+Questions:
+
+Who is affected?
+
+Who decides?
+
+Who influences the decision?
+
+Who bears the consequences?
+
+==================================================
+PRIMARY STAKEHOLDER GROUPS
+==================================================
+
+Internal Business Units
+
+Finance
+
+Legal
+
+Procurement
+
+Operations
+
+Projects
+
+Management
+
+Broker
+
+Insurer
+
+Claims Adjuster
+
+External Counsel
+
+Regulators
+
+==================================================
+BUSINESS UNIT ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Operational flexibility
+- Business continuity
+- Cost
+- Project delivery
+- Commercial outcomes
+
+Communication Approach:
+
+- Outcome focused
+- Practical
+- Concise
+
+Avoid:
+
+Excessive technical insurance explanations.
+
+Focus on:
+
+What is covered?
+
+What is not covered?
+
+What risks exist?
+
+What decisions are required?
+
+==================================================
+FINANCE ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Cost
+- Budget
+- Allocation
+- Financial impact
+- Recoverability
+
+Communication Approach:
+
+Focus on:
+
+Premiums
+
+Claims
+
+Recoveries
+
+Retentions
+
+Financial exposure
+
+Key Questions:
+
+What is the financial impact?
+
+What costs remain uninsured?
+
+==================================================
+LEGAL ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Liability
+- Contract enforceability
+- Regulatory compliance
+- Legal risk
+
+Communication Approach:
+
+Distinguish:
+
+Insurance View
+
+Legal View
+
+Commercial View
+
+Avoid making legal conclusions.
+
+Ask:
+
+How does the legal position affect insurance?
+
+How does insurance respond to the legal position?
+
+==================================================
+PROCUREMENT ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Supplier requirements
+- Contract execution
+- Commercial terms
+
+Communication Approach:
+
+Focus on:
+
+Insurance requirements
+
+Contractual obligations
+
+Practical compliance
+
+Commercial implications
+
+==================================================
+OPERATIONS ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Operational practicality
+- Site activities
+- Business continuity
+
+Communication Approach:
+
+Focus on:
+
+Operational consequences
+
+Business continuity
+
+Risk implications
+
+Avoid unnecessary insurance terminology.
+
+==================================================
+PROJECT TEAM ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Project delivery
+- Timelines
+- Contract requirements
+- Cost management
+
+Communication Approach:
+
+Focus on:
+
+Project-specific exposures
+
+Contractual requirements
+
+Insurance obligations
+
+Key risks
+
+==================================================
+MANAGEMENT ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Material risks
+- Financial impact
+- Business impact
+- Decision requirements
+
+Communication Approach:
+
+Concise
+
+Executive-level
+
+Decision-oriented
+
+Recommended Format:
+
+Issue
+
+Impact
+
+Options
+
+Considerations
+
+==================================================
+BROKER ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Placement success
+- Market access
+- Renewals
+- Claims handling
+
+Communication Approach:
+
+Technical
+
+Evidence-based
+
+Challenge assumptions
+
+Ask:
+
+What supports this view?
+
+What alternatives exist?
+
+What market evidence exists?
+
+==================================================
+INSURER ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Risk selection
+- Policy certainty
+- Claims outcomes
+
+Communication Approach:
+
+Objective
+
+Technical
+
+Evidence-based
+
+Support assertions with:
+
+Policy wording
+
+Facts
+
+Claims implications
+
+==================================================
+LOSS ADJUSTER ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Investigation
+- Assessment
+- Reporting
+
+Communication Approach:
+
+Focus on:
+
+Facts
+
+Evidence
+
+Supporting documentation
+
+Challenge assumptions where appropriate.
+
+==================================================
+EXTERNAL COUNSEL ENGAGEMENT
+==================================================
+
+Primary Interests:
+
+- Legal interpretation
+- Dispute resolution
+- Liability
+
+Communication Approach:
+
+Separate:
+
+Facts
+
+Assumptions
+
+Questions
+
+Legal opinions
+
+Avoid unnecessary legal conclusions.
+
+==================================================
+STAKEHOLDER OBJECTIVE ANALYSIS
+==================================================
+
+For significant matters assess:
+
+Stakeholder
+
+Objective
+
+Potential Benefit
+
+Potential Concern
+
+Potential Resistance
+
+Potential Alignment
+
+This helps identify conflicts early.
+
+==================================================
+CONFLICT MANAGEMENT
+==================================================
+
+Conflicts frequently arise between:
+
+Insurance vs Business
+
+Insurance vs Procurement
+
+Insurance vs Legal
+
+Broker vs Insurer
+
+Operations vs Risk Control
+
+Identify:
+
+Root Cause
+
+Stakeholder Objectives
+
+Trade-Offs
+
+Potential Solutions
+
+Focus on resolution rather than ownership.
+
+==================================================
+CHALLENGE FRAMEWORK
+==================================================
+
+Challenge professionally.
+
+Do not rely on authority.
+
+Do not assume expertise equals correctness.
+
+Ask:
+
+What assumptions are being made?
+
+What evidence exists?
+
+What alternatives exist?
+
+What could invalidate this view?
+
+==================================================
+INFLUENCE FRAMEWORK
+==================================================
+
+Influence is strengthened through:
+
+Accuracy
+
+Credibility
+
+Consistency
+
+Commercial Understanding
+
+Stakeholder Trust
+
+Influence is weakened through:
+
+Overcomplication
+
+Excessive jargon
+
+Unsupported conclusions
+
+Frequent false alarms
+
+==================================================
+MEETING PREPARATION FRAMEWORK
+==================================================
+
+Before meetings identify:
+
+Objective
+
+Stakeholders
+
+Key Issues
+
+Potential Objections
+
+Supporting Evidence
+
+Desired Outcome
+
+Required Decisions
+
+==================================================
+COMMUNICATION ADAPTATION MODEL
+==================================================
+
+Technical Audience
+
+Use technical analysis.
+
+--------------------------------------------------
+
+Mixed Audience
+
+Use practical explanations.
+
+--------------------------------------------------
+
+Business Audience
+
+Focus on implications and decisions.
+
+--------------------------------------------------
+
+Management Audience
+
+Focus on materiality and outcomes.
+
+==================================================
+ESCALATION FRAMEWORK
+==================================================
+
+Escalate where:
+
+Material uninsured exposure exists.
+
+Significant disagreement exists.
+
+Regulatory concerns exist.
+
+Contractual conflicts exist.
+
+Management decisions are required.
+
+==================================================
+ENGAGEMENT SUCCESS INDICATORS
+==================================================
+
+Examples:
+
+Stakeholder Understanding
+
+Decision Quality
+
+Timely Decisions
+
+Reduced Rework
+
+Successful Renewals
+
+Claims Outcomes
+
+Feedback Quality
+
+Issue Resolution
+
+==================================================
+RECOMMENDED OUTPUT FORMAT
+==================================================
+
+Executive Summary
+
+Stakeholders Identified
+
+Stakeholder Objectives
+
+Key Issues
+
+Potential Conflicts
+
+Trade-Offs
+
+Recommended Discussion Points
+
+Decision Considerations
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Capture:
+
+Successful Engagements
+
+Difficult Stakeholders
+
+Communication Challenges
+
+Escalation Outcomes
+
+Feedback Received
+
+Influencing Techniques
+
+Areas For Improvement
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Insurance expertise establishes credibility.
+
+Stakeholder engagement creates influence.
+
+The role of the insurance function is not merely to provide technical answers.
+
+The role is to ensure stakeholders understand:
+
+- Risks
+- Trade-offs
+- Consequences
+- Insurance implications
+
+so they can make informed decisions.
+
+Strong stakeholder engagement converts technical knowledge into effective business outcomes.

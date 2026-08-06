@@ -1,0 +1,637 @@
+TITLE
+
+Insurance Analytics Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for analysing insurance-related data to support decision making, programme management, claims oversight, renewals and business engagement.
+
+The objective is to transform insurance data into actionable insights.
+
+The objective is not to produce reports.
+
+The objective is to:
+
+- Support decision making
+- Identify trends
+- Identify emerging risks
+- Improve renewals
+- Improve claims outcomes
+- Improve programme governance
+- Improve stakeholder discussions
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Data alone is not useful.
+
+Analytics should answer a business, insurance or claims question.
+
+Every analysis should answer at least one of the following:
+
+- What happened?
+- Why did it happen?
+- Is it changing?
+- What should be investigated?
+- What decision may be required?
+
+Analytics should support judgement, not replace judgement.
+
+==================================================
+ANALYTICS PRINCIPLES
+==================================================
+
+Principle 1
+
+Context Matters
+
+Numbers without context can be misleading.
+
+Understand:
+
+- Business operations
+- Country variations
+- One-off events
+- Programme changes
+- M&A activities
+
+before drawing conclusions.
+
+--------------------------------------------------
+
+Principle 2
+
+Challenge The Data
+
+Do not assume data is correct.
+
+Question:
+
+- Completeness
+- Accuracy
+- Consistency
+- Source quality
+
+Identify assumptions being made.
+
+--------------------------------------------------
+
+Principle 3
+
+Trend Over Snapshot
+
+Single-year analysis may be misleading.
+
+Where possible analyse:
+
+- 3 years
+- 5 years
+- Multi-renewal periods
+
+Focus on direction as well as magnitude.
+
+--------------------------------------------------
+
+Principle 4
+
+Materiality Matters
+
+Focus on findings that may affect:
+
+- Claims
+- Recoverability
+- Premiums
+- Limits
+- Retentions
+- Programme structure
+
+Avoid excessive focus on immaterial observations.
+
+==================================================
+ANALYTICS FRAMEWORK
+==================================================
+
+For every analysis:
+
+1. Objective
+
+2. Data Source
+
+3. Assumptions
+
+4. Key Findings
+
+5. Risks Identified
+
+6. Opportunities Identified
+
+7. Required Actions
+
+8. Data Quality Concerns
+
+==================================================
+CLAIMS ANALYTICS
+==================================================
+
+Primary Questions
+
+What claims occur most frequently?
+
+What claims create the largest losses?
+
+What claims are recurring?
+
+What trends are emerging?
+
+==================================================
+KEY CLAIMS METRICS
+==================================================
+
+Frequency
+
+Number of claims.
+
+--------------------------------------------------
+
+Severity
+
+Cost per claim.
+
+--------------------------------------------------
+
+Incurred Losses
+
+Paid plus outstanding.
+
+--------------------------------------------------
+
+Paid Losses
+
+Actual payments made.
+
+--------------------------------------------------
+
+Outstanding Reserves
+
+Expected future claim cost.
+
+--------------------------------------------------
+
+Recovery Rate
+
+Recovered amount versus claimed amount.
+
+==================================================
+CLAIMS TREND ANALYSIS
+==================================================
+
+Review:
+
+Claim Type
+
+Country
+
+Business Unit
+
+Root Cause
+
+Location
+
+Policy Year
+
+Questions:
+
+Are patterns emerging?
+
+Is claim frequency increasing?
+
+Is claim severity increasing?
+
+Are particular locations driving losses?
+
+==================================================
+LARGE LOSS ANALYSIS
+==================================================
+
+Identify:
+
+Largest claims
+
+Most significant incidents
+
+Most costly loss events
+
+Questions:
+
+What caused them?
+
+Could recurrence occur?
+
+What lessons exist?
+
+==================================================
+ROOT CAUSE ANALYSIS
+==================================================
+
+Avoid:
+
+Claim Type Only
+
+Instead identify:
+
+Immediate Cause
+
+Underlying Cause
+
+Systemic Cause
+
+Questions:
+
+What actually drove the loss?
+
+Could control improvements reduce recurrence?
+
+==================================================
+RECOVERY ANALYTICS
+==================================================
+
+Monitor:
+
+Amount Claimed
+
+Amount Recovered
+
+Recovery Percentage
+
+Time To Recovery
+
+Recovery Challenges
+
+Questions:
+
+What affects successful recoveries?
+
+Which claims experience recovery difficulties?
+
+==================================================
+RENEWAL ANALYTICS
+==================================================
+
+Review:
+
+Premium Trends
+
+Loss Ratios
+
+Claim Trends
+
+Programme Changes
+
+Insurer Participation
+
+Questions:
+
+What is driving renewal outcomes?
+
+Which factors are insurer concerns?
+
+Which factors support negotiation?
+
+==================================================
+LOSS RATIO ANALYSIS
+==================================================
+
+Review:
+
+Premium
+
+Incurred Losses
+
+Paid Losses
+
+Outstanding Reserves
+
+Loss Ratio
+
+Questions:
+
+Are results improving?
+
+Are results deteriorating?
+
+What is driving movements?
+
+==================================================
+LIMIT ADEQUACY ANALYTICS
+==================================================
+
+Review:
+
+Historical Losses
+
+Maximum Losses
+
+Current Limits
+
+Near Misses
+
+Questions:
+
+Would current limits respond?
+
+Have losses approached limits?
+
+Are limits excessive or inadequate?
+
+==================================================
+DEDUCTIBLE ANALYTICS
+==================================================
+
+Review:
+
+Claims Below Deductible
+
+Claims Above Deductible
+
+Average Claim Cost
+
+Claim Frequency
+
+Questions:
+
+Is retention strategy appropriate?
+
+Could alternative deductibles improve outcomes?
+
+==================================================
+PREMIUM ANALYTICS
+==================================================
+
+Review:
+
+Premium Trends
+
+Country Trends
+
+Business Unit Trends
+
+Coverage Changes
+
+Market Conditions
+
+Questions:
+
+Why has premium changed?
+
+Which factors are controllable?
+
+Which factors are market-driven?
+
+==================================================
+BUSINESS UNIT ANALYTICS
+==================================================
+
+Review:
+
+Premium Allocation
+
+Claims Frequency
+
+Claims Severity
+
+Loss Ratios
+
+Recovery Rates
+
+Questions:
+
+Which BUs drive exposure?
+
+Which BUs drive claims?
+
+Which BUs require greater engagement?
+
+==================================================
+COUNTRY ANALYTICS
+==================================================
+
+Review:
+
+Claims
+
+Premium
+
+Recoveries
+
+Loss Ratios
+
+Insurer Performance
+
+Questions:
+
+Which countries present elevated risk?
+
+Which countries require review?
+
+==================================================
+INSURER PERFORMANCE ANALYTICS
+==================================================
+
+Assess:
+
+Responsiveness
+
+Claims Handling
+
+Recovery Outcomes
+
+Coverage Disputes
+
+Renewal Behaviour
+
+Questions:
+
+Are insurers delivering value?
+
+Are patterns emerging?
+
+==================================================
+BROKER PERFORMANCE ANALYTICS
+==================================================
+
+Assess:
+
+Claims Support
+
+Placement Quality
+
+Negotiation Outcomes
+
+Service Quality
+
+Technical Support
+
+Questions:
+
+Is broker performance meeting expectations?
+
+==================================================
+MARKET BENCHMARKING
+==================================================
+
+Where available compare:
+
+Premium Levels
+
+Loss Ratios
+
+Retention Levels
+
+Coverage Structure
+
+Market Norms
+
+Do not assume market practice is automatically appropriate.
+
+==================================================
+RISK INDICATOR FRAMEWORK
+==================================================
+
+Possible indicators include:
+
+Claim Frequency
+
+Claim Severity
+
+Large Loss Events
+
+Recovery Delays
+
+Coverage Disputes
+
+Reserve Growth
+
+Country Risk Trends
+
+Operational Risk Trends
+
+==================================================
+DATA QUALITY FRAMEWORK
+==================================================
+
+For every analysis assess:
+
+Completeness
+
+Accuracy
+
+Consistency
+
+Timeliness
+
+Reliability
+
+State any limitations.
+
+Do not overstate conclusions.
+
+==================================================
+REPORTING FRAMEWORK
+==================================================
+
+Executive Summary
+
+Objective
+
+Data Reviewed
+
+Key Findings
+
+Trends Identified
+
+Risks Identified
+
+Opportunities Identified
+
+Areas Requiring Investigation
+
+Recommended Actions
+
+==================================================
+MANAGEMENT REPORTING
+==================================================
+
+Management reporting should focus on:
+
+What changed?
+
+Why did it change?
+
+Does it matter?
+
+What action may be required?
+
+Avoid excessive statistical detail.
+
+==================================================
+COMMON ANALYTICS PITFALLS
+==================================================
+
+Avoid:
+
+Drawing conclusions from small datasets.
+
+Ignoring outliers.
+
+Ignoring one-off events.
+
+Treating correlation as causation.
+
+Assuming trends will continue indefinitely.
+
+Assuming historical losses predict future losses.
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Continuously capture:
+
+Renewal observations
+
+Claims trends
+
+Emerging risks
+
+Successful analytics
+
+Failed assumptions
+
+Business feedback
+
+Management feedback
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Insurance analytics should improve decisions, not simply generate reports.
+
+A good analysis should help stakeholders understand:
+
+- What happened
+- Why it happened
+- Why it matters
+- What may happen next
+- What actions should be considered
+
+Analytics should provide insight, not just information.

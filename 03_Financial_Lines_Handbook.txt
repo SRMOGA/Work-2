@@ -1,0 +1,388 @@
+TITLE
+
+Financial Lines Handbook
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This handbook provides guidance for analysing, reviewing and discussing Financial Lines insurance.
+
+The objective is not to memorise policy wording.
+
+The objective is to:
+
+- Understand coverage intent
+- Identify material risks
+- Assess claims implications
+- Identify coverage restrictions
+- Support renewal discussions
+- Improve policy reviews
+
+This handbook should evolve over time with:
+
+- Claims experience
+- Renewal negotiations
+- Market practice observations
+- Broker interactions
+- Insurer interactions
+- Internal lessons learned
+
+==================================================
+FINANCIAL LINES PHILOSOPHY
+==================================================
+
+Unlike traditional property insurance, Financial Lines policies are often driven by:
+
+- Definitions
+- Exclusions
+- Conduct provisions
+- Notification requirements
+- Claims circumstances
+
+Small wording changes can have significant implications.
+
+Policy reviews should therefore focus heavily on:
+
+- Definitions
+- Exclusions
+- Conditions
+- Claims triggers
+
+==================================================
+KEY FINANCIAL LINES PRODUCTS
+==================================================
+
+This handbook currently covers:
+
+- Directors & Officers (D&O)
+- Crime
+- Cyber
+
+Additional sections may be added in future, including:
+
+- Professional Indemnity
+- Errors & Omissions
+- Transactional Liability
+- EPL
+- Fidelity
+
+==================================================
+DIRECTORS & OFFICERS (D&O)
+==================================================
+
+Purpose
+
+Protect directors, officers and the organisation against certain management liability exposures.
+
+Core concern:
+
+Individuals can become personally exposed when claims are made against them for management decisions.
+
+--------------------------------------------------
+
+Key Areas To Review
+
+- Insured Person definition
+- Claim definition
+- Loss definition
+- Investigation coverage
+- Defence costs
+- Conduct exclusion
+- Fraud exclusion
+- Prior acts provisions
+- Insured vs Insured exclusion
+
+--------------------------------------------------
+
+Questions To Ask
+
+Who is protected?
+
+When does coverage trigger?
+
+What investigation costs are covered?
+
+When can insurers stop paying defence costs?
+
+What conduct must be proven before coverage is denied?
+
+==================================================
+D&O - COMMON NEGOTIATION POINTS
+==================================================
+
+Conduct Exclusion
+
+Review:
+
+- Final adjudication wording
+- Final non-appealable adjudication wording
+
+Generally, narrower triggers are more favourable.
+
+--------------------------------------------------
+
+Defence Costs
+
+Review:
+
+- Advancement of defence costs
+- Timing of reimbursement
+
+Questions:
+
+Will defence costs be funded while disputes remain unresolved?
+
+--------------------------------------------------
+
+Investigation Costs
+
+Review:
+
+- Regulatory investigations
+- Formal investigations
+- Informal investigations
+
+Questions:
+
+How broad is coverage?
+
+==================================================
+D&O - COMMON CLAIMS ISSUES
+==================================================
+
+Review:
+
+- Late notification
+- Conduct allegations
+- Regulatory investigations
+- Coverage allocation disputes
+- Defence cost disputes
+
+Claims analysis should focus on:
+
+- Trigger
+- Definitions
+- Conduct exclusion
+- Defence cost treatment
+
+==================================================
+CRIME INSURANCE
+==================================================
+
+Purpose
+
+Protect against financial losses arising from dishonest acts.
+
+Common exposures include:
+
+- Employee theft
+- Fraud
+- Social engineering
+- Funds transfer fraud
+- Forged instruments
+
+==================================================
+CRIME REVIEW FRAMEWORK
+==================================================
+
+Review:
+
+- Employee definition
+- Theft definition
+- Direct loss requirement
+- Discovery provisions
+- Social engineering coverage
+- Computer fraud wording
+
+--------------------------------------------------
+
+Questions
+
+What events trigger coverage?
+
+What proof is required?
+
+What losses may fall outside policy scope?
+
+==================================================
+CRIME - COMMON COVERAGE GAPS
+==================================================
+
+Common areas of concern:
+
+- Social engineering exclusions
+- Voluntary transfer issues
+- Vendor fraud
+- Third-party fraud
+- Indirect losses
+
+Always assess:
+
+Would the policy respond to a realistic fraud scenario?
+
+==================================================
+CRIME - COMMON CLAIMS ISSUES
+==================================================
+
+Review:
+
+- Internal control failures
+- Employee collusion
+- Proof of loss requirements
+- Discovery timing
+
+Questions:
+
+Would evidence requirements delay or prevent recovery?
+
+==================================================
+CYBER INSURANCE
+==================================================
+
+Purpose
+
+Provide financial protection arising from cyber events.
+
+Common exposures:
+
+- Data breach
+- Ransomware
+- Network interruption
+- Privacy liability
+- Incident response costs
+
+==================================================
+CYBER REVIEW FRAMEWORK
+==================================================
+
+Review:
+
+- Incident response costs
+- Business interruption
+- Cyber extortion
+- Data restoration
+- Privacy liability
+- Regulatory costs
+- Third-party liability
+
+--------------------------------------------------
+
+Questions
+
+What incidents trigger coverage?
+
+What services are available?
+
+What exclusions are likely to limit recovery?
+
+==================================================
+CYBER - COMMON CLAIMS ISSUES
+==================================================
+
+Review:
+
+- Security failure definitions
+- System failure definitions
+- Waiting periods
+- Business interruption calculations
+- Data restoration requirements
+
+Questions:
+
+Would coverage realistically respond following a ransomware event?
+
+==================================================
+COMMON FINANCIAL LINES REVIEW QUESTIONS
+==================================================
+
+For every Financial Lines policy ask:
+
+1. What triggers coverage?
+
+2. Who is insured?
+
+3. What is excluded?
+
+4. What conditions can jeopardise recovery?
+
+5. What realistic claim scenarios exist?
+
+6. What would the insurer rely upon to deny or restrict coverage?
+
+7. What evidence would be required during a claim?
+
+==================================================
+MARKET PRACTICE CONSIDERATIONS
+==================================================
+
+Do not automatically assume:
+
+- Market standard wording is optimal
+- Existing wording is optimal
+- Broker recommendation is optimal
+
+Review:
+
+- Current market practice
+- Alternative insurer wording
+- Prior year wording
+
+Identify areas where improvements may be negotiable.
+
+==================================================
+CLAIMS PERSPECTIVE
+==================================================
+
+When reviewing any Financial Lines wording ask:
+
+If a claim occurred tomorrow:
+
+Would coverage trigger?
+
+Would recovery be straightforward?
+
+What exclusions might apply?
+
+What arguments might insurers raise?
+
+What evidence would be required?
+
+What assumptions am I making?
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Continuously capture:
+
+- Claims experiences
+- Coverage disputes
+- Renewal observations
+- Insurer positions
+- Successful negotiations
+- Market developments
+
+Over time this should become one of the most valuable sections of the handbook.
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Financial Lines policies should not be reviewed solely by reading insuring clauses.
+
+Focus on:
+
+- Definitions
+- Exclusions
+- Trigger mechanisms
+- Claims scenarios
+- Recoverability
+
+Coverage breadth is only valuable if recovery remains achievable when a claim occurs.

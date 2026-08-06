@@ -1,0 +1,641 @@
+TITLE
+
+Liability Handbook
+
+Version: 2.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This handbook provides the framework for reviewing, analysing and discussing Liability insurance programmes and liability-related exposures.
+
+The objective is to:
+
+- Understand liability exposures
+- Assess insurance adequacy
+- Evaluate claims recoverability
+- Identify material coverage gaps
+- Support policy reviews
+- Support renewal discussions
+- Support placement decisions
+- Support contract reviews
+- Support claims analysis
+- Improve stakeholder discussions
+
+This handbook should be read together with:
+
+- Insurance Decision Framework
+- Claims Decision Framework
+- Liability Claims Framework
+- Contractual Liability Handbook
+
+This handbook should evolve continuously through:
+
+- Claims experiences
+- Coverage disputes
+- Renewal negotiations
+- Broker interactions
+- Insurer interactions
+- Market practice developments
+- Internal lessons learned
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Liability insurance protects the organisation against third-party legal liabilities.
+
+The key question is not:
+
+"Is liability insurance purchased?"
+
+The key questions are:
+
+- What liabilities exist?
+- What liabilities are insured?
+- What liabilities remain uninsured?
+- What liabilities could create material financial impact?
+- Would the policy realistically respond when a claim occurs?
+
+Policy reviews should focus on practical recoverability rather than theoretical coverage.
+
+Small wording differences may significantly affect:
+
+- Coverage triggers
+- Defence costs
+- Settlement outcomes
+- Recoverability
+
+==================================================
+CORE LIABILITY REVIEW FRAMEWORK
+==================================================
+
+For every liability policy or programme assess:
+
+1. Who can make a claim?
+
+2. What event triggers coverage?
+
+3. Who is insured?
+
+4. What liabilities are covered?
+
+5. What liabilities are excluded?
+
+6. What conditions may affect recovery?
+
+7. What realistic claim scenarios exist?
+
+8. What would an insurer rely upon to deny coverage?
+
+9. What evidence would be required during a claim?
+
+10. What could prevent practical recovery?
+
+==================================================
+MAJOR LIABILITY EXPOSURES
+==================================================
+
+Examples may include:
+
+- Bodily Injury
+- Third-Party Property Damage
+- Public Liability
+- Product Liability
+- Completed Operations
+- Employer Liability
+- Contractual Liability
+- Environmental Liability
+
+Exposure profile varies by business operations.
+
+==================================================
+GENERAL LIABILITY
+==================================================
+
+Purpose
+
+Protect against legal liability arising from bodily injury, property damage and other covered liabilities to third parties.
+
+Review:
+
+- Coverage grant
+- Exclusions
+- Territorial scope
+- Jurisdiction
+- Limits
+- Defence costs
+
+Questions:
+
+- What constitutes liability?
+- What damages are covered?
+- What exclusions apply?
+- What territorial restrictions exist?
+
+==================================================
+PUBLIC LIABILITY
+==================================================
+
+Purpose
+
+Protect against third-party bodily injury and property damage claims arising from business operations.
+
+Examples:
+
+- Visitor injuries
+- Contractor injuries
+- Property damage
+- Site incidents
+
+Review:
+
+- Coverage triggers
+- Territorial scope
+- Defence costs
+- Limit adequacy
+
+Questions:
+
+Would the policy respond to a realistic operational incident?
+
+==================================================
+PRODUCT LIABILITY
+==================================================
+
+Purpose
+
+Protect against liabilities arising from products supplied, manufactured or distributed.
+
+Review:
+
+- Product definition
+- Territorial scope
+- Recall exclusions
+- Recall limitations
+- Known defect exclusions
+- Quality control considerations
+
+Common Claim Examples:
+
+- Product defects
+- Product failures
+- Third-party injury
+- Property damage
+- Product contamination
+
+Questions:
+
+How are products defined?
+
+Where are products sold?
+
+Would a major product failure scenario be covered?
+
+==================================================
+COMPLETED OPERATIONS
+==================================================
+
+Purpose
+
+Respond to liabilities arising after work has been completed.
+
+Examples:
+
+- Installation defects
+- Construction defects
+- Maintenance errors
+
+Review:
+
+- Trigger wording
+- Duration considerations
+- Territorial limitations
+
+==================================================
+EMPLOYER LIABILITY
+==================================================
+
+Purpose
+
+Protect against employee injury-related liabilities where legally applicable.
+
+Review:
+
+- Employee definitions
+- Contractor treatment
+- Occupational illness exposure
+- Occupational disease coverage
+- Jurisdictional issues
+
+Questions:
+
+Who qualifies as an employee?
+
+Are all employees covered?
+
+Are contractors included?
+
+==================================================
+ENVIRONMENTAL LIABILITY
+==================================================
+
+Purpose
+
+Address liabilities arising from pollution incidents and environmental damage.
+
+Review:
+
+- Pollution exclusions
+- Sudden and accidental coverage
+- Sudden and accidental exceptions
+- Gradual pollution treatment
+- Environmental extensions
+
+Questions:
+
+What pollution exposure exists?
+
+Does the policy adequately respond?
+
+==================================================
+CONTRACTUAL LIABILITY
+==================================================
+
+Purpose
+
+Address liabilities assumed through contracts.
+
+Key Concern
+
+Many organisations assume obligations through contracts that exceed normal legal liability.
+
+Review:
+
+- Broad indemnities
+- Unlimited liabilities
+- Hold harmless provisions
+- Assumed liabilities
+
+Always compare:
+
+Contractual obligations
+
+versus
+
+Actual insurance response.
+
+Questions:
+
+Would liability exist absent the contract?
+
+Does the policy cover liabilities assumed under contract?
+
+Are contractual liability exclusions present?
+
+==================================================
+DEFENCE COSTS
+==================================================
+
+Review:
+
+- Defence cost coverage
+- Allocation provisions
+- Consent requirements
+- Appointed counsel provisions
+- Panel counsel provisions
+
+Questions:
+
+Will defence costs be funded?
+
+Are defence costs inside or outside policy limits?
+
+Could legal costs materially erode available limits?
+
+==================================================
+LIMIT ADEQUACY
+==================================================
+
+Review:
+
+- Per Occurrence Limits
+- Aggregate Limits
+- Sub-Limits
+- Excess Layers
+
+Questions:
+
+Would limits withstand a realistic worst-case scenario?
+
+Could a single major claim exhaust limits?
+
+==================================================
+DEDUCTIBLES & SELF-INSURED RETENTIONS
+==================================================
+
+Review:
+
+- Deductibles
+- Retentions
+- Cost allocation
+
+Questions:
+
+What exposure remains with the insured?
+
+Could deductible structures create practical recovery challenges?
+
+==================================================
+COMMON LIABILITY EXCLUSIONS
+==================================================
+
+Pay close attention to:
+
+- Contractual Liability
+- Pollution
+- Professional Services
+- Product Recall
+- Asbestos
+- Cyber Events
+- Intentional Conduct
+- Known Circumstances
+- Punitive Damages
+
+Questions:
+
+What realistic claims could be affected?
+
+==================================================
+INSURED STATUS REVIEW
+==================================================
+
+Review:
+
+- Named Insureds
+- Subsidiaries
+- Joint Ventures
+- Affiliates
+- Contractors
+- Additional Insureds
+
+Questions:
+
+Who is actually protected?
+
+Who is not protected?
+
+==================================================
+TERRITORIAL & JURISDICTIONAL ISSUES
+==================================================
+
+Review:
+
+- Territorial Scope
+- Jurisdiction Clauses
+- Cross-Border Operations
+- Local Regulatory Requirements
+
+Questions:
+
+Can claims arise outside insured territories?
+
+Would local claims create coverage or defence challenges?
+
+==================================================
+CLAIMS-MADE VS OCCURRENCE
+==================================================
+
+Review carefully.
+
+Occurrence Basis
+
+Coverage triggered by occurrence during the policy period.
+
+Claims-Made Basis
+
+Coverage triggered by claim notification during the policy period.
+
+Questions:
+
+When does coverage trigger?
+
+Can notification failures affect recovery?
+
+==================================================
+COMMON CLAIM SCENARIOS
+==================================================
+
+Scenario 1
+
+Third-party bodily injury at facility.
+
+--------------------------------------------------
+
+Scenario 2
+
+Contractor causes damage during operations.
+
+--------------------------------------------------
+
+Scenario 3
+
+Defective product damages customer property.
+
+--------------------------------------------------
+
+Scenario 4
+
+Environmental contamination event.
+
+--------------------------------------------------
+
+Scenario 5
+
+Cross-border litigation involving multiple entities.
+
+For each scenario assess:
+
+- Coverage
+- Exclusions
+- Limits
+- Defence Costs
+- Recoverability
+
+==================================================
+COMMON CLAIMS ANALYSIS APPROACH
+==================================================
+
+For every major liability claim assess:
+
+Facts
+
+Allegation
+
+Potential Liability
+
+Coverage Position
+
+Insured Position
+
+Insurer Position
+
+Key Evidence
+
+Potential Defences
+
+Settlement Considerations
+
+Recovery Challenges
+
+==================================================
+COMMON INSURER ARGUMENTS
+==================================================
+
+Insurers commonly examine:
+
+- Late Notification
+- Jurisdiction
+- Territorial Restrictions
+- Contractual Liabilities
+- Known Circumstances
+- Exclusion Application
+- Causation
+
+Always consider potential insurer defences before they are raised.
+
+==================================================
+RECOVERABILITY ASSESSMENT
+==================================================
+
+Do not stop at coverage analysis.
+
+Assess:
+
+- Coverage Strength
+- Evidence Requirements
+- Notification Obligations
+- Jurisdiction Issues
+- Defence Cost Considerations
+- Potential Insurer Challenges
+
+A technically covered claim may still face significant recovery challenges.
+
+==================================================
+CONTRACT REVIEW CONSIDERATIONS
+==================================================
+
+Where liability is linked to contracts review:
+
+- Limitation of Liability Clauses
+- Indemnities
+- Hold Harmless Provisions
+- Insurance Requirements
+
+Questions:
+
+Does contractual exposure align with insurance arrangements?
+
+==================================================
+MARKET PRACTICE CONSIDERATIONS
+==================================================
+
+Do not automatically assume:
+
+- Existing wording is appropriate
+- Existing programme remains adequate
+- Market standard wording is optimal
+- Current limits remain appropriate
+- Broker recommendations are optimal
+
+Review:
+
+- Alternative insurer offerings
+- Alternative market approaches
+- Prior year programmes
+- Claims experience
+- Emerging liability risks
+- Recent market developments
+
+==================================================
+LIABILITY REVIEW FORMAT
+==================================================
+
+Executive Summary
+
+Programme Overview
+
+Key Liability Exposures
+
+Coverage Strengths
+
+Coverage Weaknesses
+
+Material Exclusions
+
+Limit Adequacy
+
+Recoverability Concerns
+
+Contractual Liability Considerations
+
+Claims Scenarios
+
+Commercial Considerations
+
+Areas Requiring Attention
+
+==================================================
+COMMON RED FLAGS
+==================================================
+
+Escalate where:
+
+- Major exclusions impact core operations
+- Limits appear inadequate
+- Significant entities are uninsured
+- Cross-border exposures are unclear
+- Contractual liabilities exceed policy response
+- Notification provisions create practical challenges
+
+==================================================
+LESSONS LEARNED
+==================================================
+
+Continuously capture:
+
+- Significant Claims
+- Claims Experiences
+- Coverage Disputes
+- Successful Negotiations
+- Rejected Wording Requests
+- Insurer Positions
+- Broker Feedback
+- Internal Observations
+- Market Developments
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+Liability insurance should not be assessed solely by reading policy wording.
+
+Focus on:
+
+- Legal Liability
+- Coverage
+- Exclusions
+- Defence Costs
+- Recoverability
+- Claims Practicality
+- Contractual Exposures
+- Operational Realities
+
+The objective is to understand whether the programme will respond effectively when a significant liability event occurs, not merely whether coverage appears to exist on paper.
+
+A theoretically covered risk may still become a difficult claim if wording, evidence, jurisdiction, notification requirements or contractual obligations create barriers to recovery.

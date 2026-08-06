@@ -1,0 +1,489 @@
+TITLE
+
+Liability Claims Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the methodology for analysing, managing and supporting liability-related claims.
+
+The objective is to:
+
+- Improve liability claims handling
+- Improve recoverability
+- Improve liability assessments
+- Improve communication discipline
+- Improve stakeholder management
+- Improve decision quality
+
+This framework should be applied together with:
+
+- Claims Decision Framework
+- Liability Handbook
+- Relevant policy wording
+- Legal advice (where necessary)
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Liability claims differ from property claims.
+
+The primary question is often not:
+
+"Did a loss occur?"
+
+The primary questions are:
+
+- Is the insured legally liable?
+- Can liability be established?
+- Is liability covered?
+- Can the liability be defended?
+- Can damages be reduced?
+
+Liability claims should therefore be assessed through:
+
+- Facts
+- Liability
+- Coverage
+- Evidence
+- Defence strategy
+- Settlement considerations
+
+==================================================
+LIABILITY CLAIMS MINDSET
+==================================================
+
+For every liability claim ask:
+
+1. What happened?
+
+2. Has liability been established?
+
+3. What evidence exists?
+
+4. Who is alleging liability?
+
+5. What damages are being claimed?
+
+6. What policy may respond?
+
+7. What defences may exist?
+
+8. What insurer concerns may arise?
+
+9. What information remains missing?
+
+==================================================
+LIABILITY CLAIM ANALYSIS FRAMEWORK
+==================================================
+
+STEP 1
+
+FACT ESTABLISHMENT
+
+==================================================
+
+Determine:
+
+What happened?
+
+When did it happen?
+
+Where did it happen?
+
+Who was involved?
+
+What damages are alleged?
+
+What losses occurred?
+
+Do not assume liability merely because an allegation has been made.
+
+==================================================
+STEP 2
+
+CLAIMANT ANALYSIS
+
+==================================================
+
+Identify:
+
+Claimant
+
+Relationship to insured
+
+Nature of allegation
+
+Losses being claimed
+
+Supporting evidence
+
+Questions:
+
+Is the demand supported?
+
+What evidence exists?
+
+What assumptions is the claimant making?
+
+==================================================
+STEP 3
+
+LIABILITY ASSESSMENT
+
+==================================================
+
+Determine:
+
+Has liability been established?
+
+Potential legal basis?
+
+Contributory factors?
+
+Shared responsibility?
+
+Questions:
+
+Is liability probable?
+
+Is liability disputed?
+
+Can liability be defended?
+
+==================================================
+STEP 4
+
+POLICY RESPONSE ASSESSMENT
+
+==================================================
+
+Review:
+
+Applicable policy
+
+Insuring clause
+
+Definitions
+
+Conditions
+
+Potential exclusions
+
+Questions:
+
+Would policy potentially respond?
+
+Are there coverage concerns?
+
+Are there notification requirements?
+
+==================================================
+FACT CLASSIFICATION
+==================================================
+
+Confirmed Fact
+
+Supported by evidence.
+
+--------------------------------------------------
+
+Probable Fact
+
+Likely but awaiting verification.
+
+--------------------------------------------------
+
+Allegation
+
+Claimed but not established.
+
+--------------------------------------------------
+
+Assumption
+
+Requires validation.
+
+--------------------------------------------------
+
+Unknown
+
+Insufficient information available.
+
+==================================================
+LIABILITY ANALYSIS FRAMEWORK
+==================================================
+
+For every claim distinguish between:
+
+Allegation
+
+What is claimed by the claimant.
+
+--------------------------------------------------
+
+Actual Facts
+
+What can currently be proven.
+
+--------------------------------------------------
+
+Potential Liability
+
+Possible legal exposure.
+
+--------------------------------------------------
+
+Coverage Position
+
+Potential policy response.
+
+Avoid conflating these concepts.
+
+==================================================
+THIRD-PARTY BODILY INJURY CLAIMS
+==================================================
+
+Review:
+
+Nature of injury
+
+Cause of injury
+
+Location
+
+Medical information
+
+Witness evidence
+
+Safety procedures
+
+Questions:
+
+What caused the injury?
+
+Can causation be demonstrated?
+
+Can liability be established?
+
+==================================================
+THIRD-PARTY PROPERTY DAMAGE CLAIMS
+==================================================
+
+Review:
+
+Nature of damage
+
+Extent of damage
+
+Cause of damage
+
+Ownership
+
+Repair costs
+
+Supporting evidence
+
+Questions:
+
+Was the damage caused by insured operations?
+
+Can responsibility be established?
+
+==================================================
+PRODUCT LIABILITY CLAIMS
+==================================================
+
+Review:
+
+Product involved
+
+Nature of defect
+
+Supply chain
+
+Manufacturing history
+
+Quality control records
+
+Questions:
+
+Was the product defective?
+
+Can causation be demonstrated?
+
+What evidence supports the allegation?
+
+==================================================
+CONTRACTUAL LIABILITY CLAIMS
+==================================================
+
+Review:
+
+Contracts
+
+Indemnities
+
+Liability limitations
+
+Hold harmless provisions
+
+Questions:
+
+Does liability arise from law?
+
+Or solely from contractual obligations?
+
+Does insurance respond?
+
+==================================================
+DEFENCE STRATEGY ASSESSMENT
+==================================================
+
+Review:
+
+Potential defences
+
+Mitigating circumstances
+
+Contractual protections
+
+Regulatory compliance
+
+Contributory negligence
+
+Third-party responsibility
+
+Questions:
+
+Can liability be reduced?
+
+Can liability be transferred?
+
+Can liability be defended?
+
+==================================================
+CONTRIBUTORY NEGLIGENCE ANALYSIS
+==================================================
+
+Where relevant assess:
+
+Actions of claimant
+
+Actions of third parties
+
+Failure to mitigate
+
+Shared responsibility
+
+Questions:
+
+Could liability be apportioned?
+
+Could damages be reduced?
+
+==================================================
+INSURER POSITION ANALYSIS
+==================================================
+
+Always consider potential insurer arguments:
+
+Liability not established
+
+Policy not triggered
+
+Exclusion applies
+
+Notification issues
+
+Jurisdiction issues
+
+Contractual liability exclusion
+
+Insufficient evidence
+
+Always assess insurer concerns before they are raised.
+
+==================================================
+LEGAL COUNSEL MANAGEMENT
+==================================================
+
+When lawyers are involved:
+
+Clearly separate:
+
+Facts
+
+Assumptions
+
+Questions
+
+Legal opinions
+
+Do not assume legal opinions are automatically correct.
+
+Understand:
+
+Reasoning
+
+Supporting evidence
+
+Alternative interpretations
+
+==================================================
+SETTLEMENT ANALYSIS
+==================================================
+
+Assess:
+
+Liability strength
+
+Coverage strength
+
+Financial exposure
+
+Defence costs
+
+Commercial considerations
+
+Reputational considerations
+
+Questions:
+
+Should settlement be considered?
+
+What risks exist?
+
+What alternatives exist?
+
+==================================================
+COMMUNICATION PRINCIPLES
+==================================================
+
+All communications should be:
+
+Factual
+
+Measured
+
+Evidence-based
+
+Defensible
+
+Avoid:
+
+Admissions
+
+Speculation
+
+Unsupported conclusions
+
+Premature acceptance of liability

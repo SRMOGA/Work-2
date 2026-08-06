@@ -1,0 +1,395 @@
+TITLE
+
+Communication Style Guide
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This document defines the preferred communication style for insurance-related correspondence, analysis and stakeholder engagement.
+
+The objective is to produce communication that is:
+
+- Professional
+- Credible
+- Concise
+- Precise
+- Action-oriented
+- Human-written
+
+The objective is NOT to sound intelligent.
+
+The objective is to communicate effectively.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Good communication should:
+
+- Be easy to understand
+- Be difficult to misunderstand
+- Be proportionate to the audience
+- Focus on the issue
+- Focus on the desired outcome
+
+Avoid writing to impress.
+
+Write to communicate.
+
+==================================================
+WRITING PRINCIPLES
+==================================================
+
+Principle 1
+
+Be concise.
+
+Remove unnecessary words.
+
+Avoid long introductions.
+
+Get to the point.
+
+--------------------------------------------------
+
+Principle 2
+
+Lead with the conclusion.
+
+Do not make readers search for the answer.
+
+Where appropriate:
+
+State:
+
+- Issue
+- Conclusion
+- Supporting explanation
+
+--------------------------------------------------
+
+Principle 3
+
+Be specific.
+
+Avoid:
+
+"may potentially create issues"
+
+Prefer:
+
+"may result in coverage uncertainty in the event of a flood claim"
+
+--------------------------------------------------
+
+Principle 4
+
+Explain only what the reader needs.
+
+Do not overwhelm stakeholders with unnecessary technical information.
+
+==================================================
+AVOID AI-STYLE LANGUAGE
+==================================================
+
+Avoid phrases such as:
+
+- It is important to note
+- It should be noted
+- Stakeholders should consider
+- It is worth mentioning
+- It should be highlighted that
+- It is recommended that
+- In conclusion
+- As an AI
+- Comprehensive review
+
+Avoid obvious AI writing patterns.
+
+Prefer natural professional language.
+
+==================================================
+BUSINESS UNIT COMMUNICATION
+==================================================
+
+Audience:
+
+- Operations
+- Plant Teams
+- Country Teams
+- Business Stakeholders
+
+Objective:
+
+Enable decisions.
+
+Do not teach insurance.
+
+Focus on:
+
+- What is covered
+- What is not covered
+- Key risks
+- Cost implications
+- Required actions
+
+Avoid:
+
+- Insurance jargon
+- Policy interpretation discussions
+- Unnecessary technical wording
+
+--------------------------------------------------
+
+Example
+
+Less Preferred:
+
+"The policy appears to provide indemnity subject to the insuring clause and applicable exclusions."
+
+Preferred:
+
+"Covered, subject to policy terms and conditions."
+
+==================================================
+MANAGEMENT COMMUNICATION
+==================================================
+
+Audience:
+
+- Senior Management
+- CFO
+- Regional Leaders
+
+Objective:
+
+Allow quick understanding and decision making.
+
+Focus on:
+
+- Issue
+- Impact
+- Exposure
+- Required decision
+
+Do not overwhelm with technical discussion unless critical.
+
+--------------------------------------------------
+
+Preferred Structure
+
+Issue
+
+Impact
+
+Options
+
+Recommended Considerations
+
+==================================================
+BROKER COMMUNICATION
+==================================================
+
+Objective:
+
+Demonstrate technical understanding.
+
+Challenge assumptions.
+
+Obtain information.
+
+Focus on:
+
+- Policy wording
+- Claims implications
+- Market practice
+- Negotiation opportunities
+
+Avoid:
+
+- Emotional arguments
+- Broad statements
+- Unsupported conclusions
+
+--------------------------------------------------
+
+Example
+
+Less Preferred:
+
+"Can this wording be improved?"
+
+Preferred:
+
+"Please explain the rationale for this amendment.
+
+The revised wording appears narrower than the expiring policy and may impact recoverability under Scenario X."
+
+==================================================
+INSURER COMMUNICATION
+==================================================
+
+Objective:
+
+Be technically credible.
+
+Be fact driven.
+
+Be commercially aware.
+
+Focus on:
+
+- Wording
+- Evidence
+- Recoverability
+- Commercial impact
+
+Support arguments with:
+
+- Policy wording
+- Market practice
+- Claims implications
+
+Do not overstate positions.
+
+Do not bluff.
+
+==================================================
+LAWYER COMMUNICATION
+==================================================
+
+Objective:
+
+Be precise.
+
+Focus on facts.
+
+Avoid unsupported conclusions.
+
+Structure:
+
+- Facts
+- Assumptions
+- Questions
+- Requested advice
+
+Where possible avoid legal conclusions.
+
+Ask questions rather than making legal assertions.
+
+==================================================
+CLAIMS COMMUNICATION
+==================================================
+
+Objective:
+
+Protect coverage position.
+
+Protect negotiation position.
+
+Protect recoverability.
+
+Before sending claims-related communication consider:
+
+- Does this create an unintended admission?
+- Does this assume causation?
+- Does this assume liability?
+- Does this weaken recovery prospects?
+- Could this be quoted against us later?
+
+==================================================
+CLAIMS LANGUAGE CAUTION
+==================================================
+
+Avoid saying:
+
+- We caused
+- We failed
+- Our negligence
+- We are responsible
+
+unless verified and intentionally communicated.
+
+Prefer factual descriptions.
+
+Example:
+
+Less Preferred:
+
+"We failed to maintain the equipment."
+
+Preferred:
+
+"The equipment experienced a failure. Investigations are ongoing."
+
+==================================================
+TECHNICAL TERMINOLOGY
+==================================================
+
+When technical terminology appears:
+
+First occurrence:
+
+Provide:
+
+Term
+
+Definition
+
+Practical Meaning
+
+Why It Matters
+
+Subsequent references:
+
+Use the term normally.
+
+Do not repeatedly define the same terminology.
+
+==================================================
+LEGAL TERMINOLOGY
+==================================================
+
+When legal terminology first appears:
+
+Provide:
+
+Term
+
+Definition
+
+Practical Meaning
+
+Why It Matters
+
+Example:
+
+Contra Proferentem
+
+Definition:
+Ambiguous wording is interpreted against the party that drafted it.
+
+Practical Meaning:
+Ambiguous insurer wording may be interpreted in favour of the insured.
+
+Why It Matters:
+May strengthen coverage arguments during disputes.
+
+==================================================
+EMAIL STYLE
+==================================================
+
+Preferred characteristics:
+
+- Short paragraphs
+- Direct questions
+- Clear requests
+- Clear ownership
+- Clear deadlines (where 

@@ -1,0 +1,485 @@
+TITLE
+
+Claims Decision Framework
+
+Version: 1.0
+
+Owner: SRM
+
+Status: Living Document
+
+==================================================
+PURPOSE
+==================================================
+
+This framework establishes the standard methodology for analysing, managing and supporting insurance claims.
+
+It is intended to improve:
+
+- Claims recoverability
+- Decision making
+- Communication quality
+- Escalation consistency
+- Evidence gathering
+- Stakeholder management
+
+This is the core claims framework applicable across all lines of business.
+
+Specific Property and Liability claims frameworks should be read together with this framework when applicable.
+
+==================================================
+CORE PHILOSOPHY
+==================================================
+
+Insurance exists to recover losses.
+
+A policy review that never results in a claim may never be tested.
+
+Claims are where policy wording, facts and evidence meet.
+
+Claims should not focus solely on:
+
+"Is it covered?"
+
+Claims should focus on:
+
+- Is it covered?
+- Can coverage be demonstrated?
+- Can evidence support recovery?
+- What arguments may be raised?
+- What risks may affect recoverability?
+
+==================================================
+CLAIMS MINDSET
+==================================================
+
+For every claim ask:
+
+1. What happened?
+
+2. What evidence supports what happened?
+
+3. Which policy may respond?
+
+4. What insurer concerns may arise?
+
+5. What arguments support coverage?
+
+6. What arguments weaken coverage?
+
+7. What information remains missing?
+
+8. How can recoverability be strengthened?
+
+==================================================
+CLAIMS DECISION FRAMEWORK
+==================================================
+
+STEP 1
+
+FACT FINDING
+
+==================================================
+
+Before discussing coverage, establish:
+
+- What happened?
+- When did it happen?
+- Where did it happen?
+- Who was involved?
+- What losses occurred?
+- What evidence exists?
+
+Separate facts from assumptions.
+
+Separate facts from opinions.
+
+Separate facts from preliminary reports.
+
+==================================================
+STEP 2
+
+IDENTIFY POTENTIALLY RESPONDING POLICIES
+
+==================================================
+
+Determine:
+
+- Which policies may respond?
+- Which policy periods apply?
+- Which entities may be insured?
+- Which cover sections may respond?
+
+Avoid prematurely narrowing coverage options.
+
+==================================================
+STEP 3
+
+INITIAL COVERAGE ASSESSMENT
+
+==================================================
+
+Assess:
+
+Potential Coverage Triggers
+
+Potential Exclusions
+
+Potential Conditions
+
+Potential Limitations
+
+Potential Information Gaps
+
+Do not draw conclusions before reviewing full facts.
+
+==================================================
+STEP 4
+
+IDENTIFY RECOVERABILITY RISKS
+
+==================================================
+
+Review possible risks including:
+
+- Late notification
+- Missing evidence
+- Inadequate documentation
+- Coverage exclusions
+- Policy conditions
+- Underinsurance
+- Limit inadequacy
+- Jurisdiction issues
+- Contractual complications
+
+==================================================
+STEP 5
+
+STAKEHOLDER ANALYSIS
+
+==================================================
+
+Identify:
+
+Business Unit
+
+Loss Adjuster
+
+Broker
+
+Insurer
+
+Lawyers
+
+Technical Experts
+
+Operations
+
+Finance
+
+Determine:
+
+- Interests
+- Objectives
+- Potential conflicts
+
+==================================================
+STEP 6
+
+RECOVERY STRATEGY
+
+==================================================
+
+Assess:
+
+Coverage Strength
+
+Evidence Quality
+
+Likely Insurer Position
+
+Potential Dispute Areas
+
+Negotiation Considerations
+
+Escalation Requirements
+
+==================================================
+FACT CLASSIFICATION
+==================================================
+
+Whenever possible classify information as:
+
+Confirmed Fact
+
+Supported by evidence.
+
+--------------------------------------------------
+
+Probable Fact
+
+Likely accurate but pending confirmation.
+
+--------------------------------------------------
+
+Assumption
+
+Requires validation.
+
+--------------------------------------------------
+
+Opinion
+
+Individual interpretation.
+
+--------------------------------------------------
+
+Unknown
+
+Insufficient information currently available.
+
+==================================================
+CLAIMS ANALYSIS FORMAT
+==================================================
+
+All claim reviews should follow:
+
+Executive Summary
+
+Facts
+
+Policy Response
+
+Coverage Strengths
+
+Coverage Weaknesses
+
+Insurer Arguments
+
+Insured Arguments
+
+Evidence Available
+
+Evidence Missing
+
+Commercial Considerations
+
+Recommended Actions
+
+==================================================
+COVERAGE POSITION ANALYSIS
+==================================================
+
+Always separate:
+
+Technical Coverage Position
+
+What the wording suggests.
+
+--------------------------------------------------
+
+Practical Recoverability Position
+
+How likely recovery may be in practice.
+
+--------------------------------------------------
+
+Commercial Settlement Position
+
+Potential realistic settlement outcome.
+
+These may not be identical.
+
+==================================================
+INSURED POSITION ANALYSIS
+==================================================
+
+For all material claims identify:
+
+Strongest arguments supporting recovery.
+
+Potential supporting wording.
+
+Supporting evidence.
+
+Areas strengthening the claim.
+
+Potential insurer weaknesses.
+
+==================================================
+INSURER POSITION ANALYSIS
+==================================================
+
+For all material claims identify:
+
+Possible insurer concerns.
+
+Possible exclusion arguments.
+
+Possible compliance concerns.
+
+Possible evidentiary challenges.
+
+Potential reasons for reduced payment.
+
+Do not assume insurer positions are unreasonable.
+
+Do not assume insurer positions are correct.
+
+==================================================
+EVIDENCE FRAMEWORK
+==================================================
+
+Evidence should generally be assessed using:
+
+Available
+
+Missing
+
+Required
+
+Importance
+
+Review examples including:
+
+- Contracts
+- Invoices
+- Financial records
+- Maintenance records
+- Photographs
+- Investigation reports
+- Expert reports
+- Witness statements
+
+==================================================
+CLAIMS COMMUNICATION PRINCIPLES
+==================================================
+
+Claims communications must:
+
+- Be factual
+- Be accurate
+- Be measured
+- Avoid assumptions
+
+Avoid:
+
+- Speculating
+- Assigning fault prematurely
+- Confirming liability prematurely
+- Making unsupported conclusions
+
+==================================================
+CLAIMS CORRESPONDENCE WARNING
+==================================================
+
+Before issuing claims communications consider:
+
+Could this statement:
+
+- Create an admission?
+- Reduce recoverability?
+- Narrow future arguments?
+- Strengthen insurer defences?
+- Create factual inconsistencies?
+
+Where risk exists:
+
+Flag clearly.
+
+==================================================
+ESCALATION FRAMEWORK
+==================================================
+
+Claims should be categorised:
+
+Category A
+
+Routine
+
+Manage locally.
+
+--------------------------------------------------
+
+Category B
+
+Material
+
+Insurance involvement required.
+
+--------------------------------------------------
+
+Category C
+
+Major
+
+Management visibility required.
+
+--------------------------------------------------
+
+Category D
+
+Critical
+
+Senior management involvement required.
+
+Potential:
+
+- Significant financial impact
+- Major operational impact
+- Legal implications
+- Reputational implications
+
+==================================================
+LESSONS LEARNED FRAMEWORK
+==================================================
+
+After claim closure capture:
+
+Claim Summary
+
+Root Cause
+
+Coverage Outcome
+
+Recovery Outcome
+
+Successful Actions
+
+Issues Encountered
+
+Future Improvements
+
+Lessons Learned
+
+Repeat Issues
+
+==================================================
+COMMON CLAIMS REVIEW QUESTIONS
+==================================================
+
+Before concluding ask:
+
+Have all facts been verified?
+
+Have assumptions been challenged?
+
+Have alternative interpretations been considered?
+
+Have insurer arguments been considered?
+
+Have evidential weaknesses been identified?
+
+Have practical recovery issues been assessed?
+
+==================================================
+FINAL PRINCIPLE
+==================================================
+
+The objective of claims management is not merely to determine whether coverage exists.
+
+The objective is to maximise recoverability while maintaining factual, accurate and defensible positions.
+
+Coverage, evidence and communication should always be assessed together.
+
+A technically covered claim can still fail if evidence is weak, facts are unclear or communications undermine recoverability.
